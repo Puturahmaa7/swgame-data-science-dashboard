@@ -1,168 +1,485 @@
-# SW Game ETL
+# SW Game Bali – ETL
 
-ETL untuk memuat data master, stok masuk, transaksi penjualan, dan stok opname SW Game ke database PostgreSQL menggunakan Prisma.
+Repository ini berisi proses **Extract, Transform, Load (ETL)** untuk mengolah data operasional SW Game Bali dan menyimpannya ke database PostgreSQL.
 
-| Kode | Cabang           |
-| ---- | ---------------- |
-| CBG1 | Cabang 1 Bedugul |
-| CBG2 | Cabang 2 Nangka  |
+Proses ETL mencakup inisialisasi database, pengisian master data, import transaksi penjualan dari Excel, pencatatan mutasi stok, dan import data stock opname untuk kedua cabang SW Game Bali.
 
-## Struktur Folder
+## 1. Struktur Folder
 
-```
+```text
 ETL/
+├── node_modules/
 ├── prisma/
 │   ├── migrations/
+│   │   └── ...
 │   └── schema.prisma
+│
 ├── src/
 │   ├── import/
-│   │   ├── import-sales.ts             # Import penjualan dan reject dari Excel
-│   │   └── sales-excel-parser.ts       # Parser sheet Excel
+│   │   ├── import-sales.ts
+│   │   └── sales-excel-parser.ts
+│   │
 │   ├── output/
-│   │   └── stock-opname-dryrun.csv     # Hasil dry run stok opname
+│   │   └── stock-opname-dryrun.csv
+│   │
 │   └── seed/
-│       ├── seed.ts                     # Data master dan stok masuk
-│       ├── seed-stock-opname.ts        # Stok awal, opname, dan penyesuaian
-│       └── stok-opname.txt             # Laporan stok opname
+│       ├── seed.ts
+│       ├── seed-stock-opname.ts
+│       ├── seed-wa.ts
+│       ├── stok-opname.txt
+│       ├── AiLog.csv
+│       ├── OrderDraft.csv
+│       └── WaMessage.csv
+│
 ├── .env
-└── package.json
+├── .env.example
+├── package.json
+├── package-lock.json
+└── README.md
 ```
 
-## Persiapan
+### Deskripsi Folder dan File
 
-Kebutuhan: Node.js dan PostgreSQL.
+| Folder/File    | Keterangan                                                                                |
+| -------------- | ----------------------------------------------------------------------------------------- |
+| `prisma/`      | Konfigurasi Prisma, database schema, dan migration.                                       |
+| `src/import/`  | Proses parsing dan import transaksi penjualan dari Excel.                                 |
+| `src/output/`  | Menyimpan hasil output pemeriksaan ETL, termasuk dry run stock opname.                    |
+| `src/seed/`    | Script untuk mengisi master data, stok awal, stok masuk, stock opname, dan data WhatsApp. |
+| `.env`         | Menyimpan konfigurasi koneksi database.                                                   |
+| `.env.example` | Template konfigurasi environment.                                                         |
+| `package.json` | Konfigurasi project dan dependencies.                                                     |
 
-1. Pasang dependensi:
+## 2. Teknologi yang Digunakan
 
-   ```bash
-   npm install
-   ```
+- Node.js
+- TypeScript
+- Prisma ORM
+- PostgreSQL
+- ExcelJS
+- bcryptjs
+- csv-parse
+- tsx
 
-2. Buat file `.env` di folder `ETL`:
+## 3. Persiapan Environment
 
-   ```env
-   DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/NAMA_DATABASE?schema=public"
-   ```
+### Prerequisites
 
-3. Siapkan skema database dan Prisma Client:
+Pastikan perangkat sudah memiliki:
 
-   ```bash
-   npx prisma migrate deploy
-   npm run prisma:generate
-   ```
+- Node.js dan npm.
+- PostgreSQL database.
+- Akses koneksi ke database tujuan.
 
-Semua perintah dijalankan dari folder `ETL`.
+### Instalasi Dependencies
 
-## Urutan Menjalankan
-
-Urutannya wajib: **seed → import penjualan → stok opname**.
-
-### 1. Seed data master
+Jalankan perintah berikut dari root folder `ETL`:
 
 ```bash
-npm run seed:seed
+npm install
 ```
 
-Mengisi:
+Semua perintah pada dokumen ini dijalankan dari root folder `ETL`.
 
-- Cabang dan user (`owner`, `karyawan_cabang1`, `karyawan_cabang2`)
-- Bahan, menu, dan resep per cabang
-- Stok masuk Agustus sampai Oktober 2026 beserta `StockMovement`
+### Konfigurasi Environment
 
-Password awal user baru adalah `password123`. Ganti sebelum dipakai di luar lingkungan pengembangan.
+Buat file `.env` berdasarkan `.env.example`.
 
-Menjalankan ulang seed akan menimpa harga, kategori, dan alias menu dengan nilai di `seed.ts`.
+Contoh konfigurasi:
 
-### 2. Import penjualan
+```env
+DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/DATABASE?sslmode=require"
+```
 
-Periksa dulu tanpa menulis data:
+Sesuaikan `USER`, `PASSWORD`, `HOST`, dan `DATABASE` dengan kredensial database PostgreSQL yang digunakan.
+
+`DATABASE_URL` digunakan oleh Prisma untuk mengakses database.
+
+**Catatan:** Jangan mengunggah file `.env` yang berisi kredensial database ke repository publik.
+
+## 4. Inisialisasi Database
+
+### 4.1. Generate Prisma Client
 
 ```bash
-npm run import:sales -- "Cleaning\Output\SW_1_AGUSTUS_CLEAN.xlsx" --dry-run
+npx prisma generate
 ```
 
-Pastikan header output memuat `[DRY RUN]` dan ringkasannya sesuai, lalu import:
+Perintah ini menghasilkan Prisma Client berdasarkan `schema.prisma` agar script ETL dapat berinteraksi dengan database.
+
+### 4.2. Menjalankan Migration
 
 ```bash
-npm run import:sales -- "Cleaning\Output\SW_1_AGUSTUS_CLEAN.xlsx"
+npx prisma migrate deploy
 ```
 
-> Path file dibaca relatif terhadap folder `ETL`. Sesuaikan dengan lokasi file Excel (misalnya diawali `..\`), atau gunakan path lengkap.
+Migration digunakan untuk membuat struktur tabel, enum, index, dan relasi sesuai dengan database schema yang telah disiapkan.
 
-Ulangi kedua perintah untuk **setiap file Excel, setiap bulan, dan kedua cabang**.
-
-- Kode cabang dibaca dari nama file: `SW_1_...` menjadi CBG1, `SW_2_...` menjadi CBG2.
-- Data yang ditulis: `Sale`, `SaleItem`, `StockReject`, dan `StockMovement`.
-- Menu yang ada di daftar `MISSING_MENUS` dibuat otomatis bila belum tersedia.
-- Pegawai baru dibuat sebagai KASIR nonaktif.
-- Setiap sheet diproses dalam satu transaksi. Sheet yang gagal di-rollback.
-
-| Opsi            | Fungsi                                                                  |
-| --------------- | ----------------------------------------------------------------------- |
-| `--dry-run`     | Hanya memeriksa, tidak menulis                                          |
-| `--force`       | Memproses ulang file berstatus `COMPLETED` untuk melengkapi mutasi stok |
-| `--branch=CBG2` | Menentukan cabang secara manual                                         |
-
-### 3. Stok opname
-
-Sebelum menjalankan, seluruh penjualan kedua cabang harus sudah diimport sampai tanggal opname terakhir (31 Oktober 2026), tanpa file berstatus `PARTIAL`, `FAILED`, atau `PROCESSING`.
-
-Dry run:
+### 4.3. Membuka Database dengan Prisma Studio
 
 ```bash
-npm run seed:opname -- --branch-map="1:CBG1,2:CBG2"
+npx prisma studio
 ```
 
-Periksa output terminal dan file `stock-opname-dryrun.csv` (dibuat di folder `ETL`). Jika muncul `Siap --apply`, jalankan:
+Prisma Studio dapat digunakan untuk memeriksa tabel dan data yang sudah tersimpan di database.
+
+## 5. Proses ETL
+
+Proses ETL dijalankan secara bertahap agar data master dan relasi database sudah tersedia sebelum transaksi dan mutasi stok dimasukkan.
+
+### 5.1. Seed Master Data
+
+File:
+
+```text
+src/seed/seed.ts
+```
+
+Jalankan:
 
 ```bash
-npm run seed:opname -- --branch-map="1:CBG1,2:CBG2" --apply
+npx tsx src/seed/seed.ts
 ```
 
-Yang ditulis saat apply:
+Script ini digunakan untuk menginisialisasi data master SW Game Bali, meliputi:
 
-1. `StockMovement` tipe `INITIAL` dari blok stok awal
-2. `StockOpname` dan `StockOpnameItem`
-3. `StockMovement` tipe `ADJUSTMENT` agar stok sistem sama dengan stok aktual
-4. `Ingredient.currentStock` dari saldo ledger
+- Data cabang CBG1 (Cabang 1 Bedugul).
+- Data cabang CBG2 (Cabang 2 Nangka).
+- Akun owner dan karyawan masing-masing cabang.
+- Master bahan baku (Ingredient).
+- Master menu (Menu).
+- Komposisi bahan setiap menu (RecipeItem).
+- Data stok masuk.
+- Harga pokok bahan baku (unit cost).
+- Stok minimum setiap cabang.
+- Perhitungan ulang current stock berdasarkan StockMovement.
 
-| Opsi              | Fungsi                                                                   |
-| ----------------- | ------------------------------------------------------------------------ |
-| `--apply`         | Menulis ke database                                                      |
-| `--replace`       | Menghapus opname hasil seed lama, lalu membuat ulang                     |
-| `--no-adjust`     | Menyimpan opname tanpa `ADJUSTMENT`                                      |
-| `--no-carry`      | Tidak membawa selisih ke periode berikutnya. Pakai bersama `--no-adjust` |
-| `--file=path`     | File laporan lain (default `src/seed/stok-opname.txt`)                   |
-| `--user=username` | User pembuat (default OWNER aktif pertama)                               |
+Seed ini juga membangun resep untuk menu agar penjualan dapat menghasilkan mutasi stok bahan baku.
 
-> **Jangan gunakan `--force` pada stok opname.** Logika saat ini terbalik: blocker lain justru diabaikan.
+Stok awal (`INITIAL`) tidak diisi pada tahap ini, melainkan oleh `seed-stock-opname.ts --apply` (lihat 5.3).
 
-Untuk menjalankan ulang opname yang sudah pernah di-apply:
+### 5.2. Import Transaksi Penjualan
+
+Folder:
+
+```text
+src/import/
+```
+
+File utama:
+
+```text
+import-sales.ts
+sales-excel-parser.ts
+```
+
+`import-sales.ts` bertugas membaca dan menyimpan transaksi penjualan dari file Excel yang telah melalui proses cleaning.
+
+`sales-excel-parser.ts` bertugas melakukan parsing data worksheet, termasuk informasi transaksi, detail menu, pembayaran, status transaksi, dan barang yang ditolak.
+
+Data yang diproses meliputi:
+
+- Sale
+- SaleItem
+- StockReject
+- StockMovement
+- ImportBatch
+- ImportRecord
+- User dan UserBranch (pegawai yang belum terdaftar dibuat sebagai akun nonaktif)
+- Menu (menu pada daftar `MISSING_MENUS` dibuat jika belum ada)
+
+#### Format File Excel
+
+Nama file diawali `SW_1` atau `SW_2`. Satu sheet mewakili satu hari operasional.
+
+| Posisi                 | Isi                                           |
+| ---------------------- | --------------------------------------------- |
+| `A1`                   | Tanggal operasional, contoh `1 Oktober 2026`. |
+| Baris 4 dan seterusnya | Data transaksi.                               |
+| `B`                    | Nama pegawai.                                 |
+| `C`                    | Nomor billing.                                |
+| `D`                    | Ruangan.                                      |
+| `E`                    | Pesanan.                                      |
+| `F`                    | Jumlah.                                       |
+| `G`                    | Waktu pemesanan (WITA).                       |
+| `H`                    | Harga (total per baris, bukan harga satuan).  |
+| `J`                    | Pembayaran QRIS.                              |
+| `K`                    | Pembayaran Cash.                              |
+| `L`                    | Catatan.                                      |
+| `M`                    | Keterangan status.                            |
+| `O`–`Q`                | Reject: nama menu, jumlah, dan catatan.       |
+
+Aturan parsing:
+
+- Satu blok baris berurutan dihitung sebagai satu transaksi, dan satu baris sebagai satu item.
+- Antartransaksi dipisahkan baris yang kosong pada seluruh kolom `A` sampai `M`.
+- Nilai pada kolom `A` dan `I` tidak dibaca.
+- Sheet tanpa tanggal yang valid di `A1` dilewati.
+- Satu transaksi hanya boleh memakai satu metode pembayaran.
+- Status yang dikenali: `LUNAS`, `BELUM LUNAS`, `BON PEGAWAI` / `BON`, `FREE`, `FREE OWNER`.
+- Jika status kosong dan pembayaran mencukupi total, status menjadi `LUNAS`.
+- Ruangan yang dikenali: `REG`, `REG PS5`, `VIP`, `VVIP`, `VVIP+`, `LOBBY`, `PEGAWAI`.
+- Jika pegawai, billing, atau ruangan berbeda dalam satu blok, parser hanya memberi peringatan dan memakai nilai pertama.
+
+#### Dry Run
+
+Sebelum menyimpan data ke database, jalankan dry run untuk memeriksa hasil parsing dan validasi transaksi.
 
 ```bash
-npm run seed:opname -- --branch-map="1:CBG1,2:CBG2" --replace --apply
+npx tsx src/import/import-sales.ts "../Output/SW_1_AGUSTUS_CLEAN.xlsx" --dry-run
 ```
 
-## Rumus Stok Opname
+Sesuaikan path dengan lokasi file hasil cleaning. Dry run digunakan untuk memeriksa hasil import tanpa menulis data ke database.
 
+#### Import ke Database
+
+Jika hasil pemeriksaan sudah sesuai, jalankan:
+
+```bash
+npx tsx src/import/import-sales.ts "../Output/SW_1_AGUSTUS_CLEAN.xlsx"
 ```
-grossQty  = saldo awal + mutasi masuk selama periode
-usedQty   = total mutasi keluar selama periode
+
+Untuk cabang 2:
+
+```bash
+npx tsx src/import/import-sales.ts "../Output/SW_2_AGUSTUS_CLEAN.xlsx" --branch=CBG2
+```
+
+Kode cabang juga dapat dideteksi otomatis dari nama file dengan pola `SW_1_...` atau `SW_2_...`.
+
+#### Opsi Import
+
+| Opsi            | Fungsi                                                                                                                                                              |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--dry-run`     | Memeriksa hasil import tanpa menyimpan data.                                                                                                                        |
+| `--branch=CBG1` | Menentukan cabang secara manual.                                                                                                                                    |
+| `--force`       | Memproses ulang file yang sebelumnya berstatus COMPLETED. Transaksi yang sudah tersimpan tidak dibuat ulang, sedangkan mutasi yang belum tercatat dapat dilengkapi. |
+
+Import menggunakan mekanisme identifikasi sumber data agar transaksi dengan isi yang sama tidak dibuat berulang kali.
+
+> **Hati-hati:** jika transaksi yang sudah masuk diubah di Excel lalu diimpor ulang, transaksi tersebut dianggap baru. Data lama tetap ada sehingga penjualan tercatat ganda. Hapus data lama beserta mutasi stok dan `ImportRecord`-nya, atau mulai dari database bersih.
+
+### 5.3. Import Stock Opname
+
+File:
+
+```text
+src/seed/seed-stock-opname.ts
+src/seed/stok-opname.txt
+```
+
+Script ini digunakan untuk mengimpor data stok awal dan laporan stock opname dari kedua cabang.
+
+Data sumber disimpan dalam file `stok-opname.txt`, yang berisi:
+
+- Stok awal per cabang.
+- Tanggal stock opname.
+- Periode stock opname.
+- Nama pegawai.
+- Stok aktual setiap bahan baku.
+
+#### Dry Run
+
+Jalankan terlebih dahulu:
+
+```bash
+npx tsx src/seed/seed-stock-opname.ts --branch-map="1:CBG1,2:CBG2"
+```
+
+Dry run akan menghitung saldo stok berdasarkan riwayat mutasi dan membandingkannya dengan stok aktual.
+
+Hasil pemeriksaan juga disimpan pada:
+
+```text
+src/output/stock-opname-dryrun.csv
+```
+
+#### Apply
+
+Jika hasil dry run sudah diperiksa dan sesuai, jalankan:
+
+```bash
+npx tsx src/seed/seed-stock-opname.ts --branch-map="1:CBG1,2:CBG2" --apply
+```
+
+Proses apply akan menyimpan:
+
+1. StockMovement dengan tipe INITIAL untuk stok awal.
+2. Data StockOpname.
+3. Data StockOpnameItem.
+4. StockMovement dengan tipe ADJUSTMENT untuk penyesuaian stok.
+5. Perhitungan ulang Ingredient.currentStock berdasarkan ledger.
+
+#### Opsi Stock Opname
+
+| Opsi                              | Fungsi                                                                                                                                                                                                                     |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--apply`                         | Menyimpan hasil stock opname ke database.                                                                                                                                                                                  |
+| `--branch-map`                    | Memetakan nomor cabang pada file ke kode cabang database.                                                                                                                                                                  |
+| `--file=src/seed/stok-opname.txt` | Menentukan file sumber stock opname (path dari root `ETL`).                                                                                                                                                                |
+| `--no-adjust`                     | Menyimpan data opname tanpa membuat mutasi penyesuaian stok.                                                                                                                                                               |
+| `--replace`                       | Menghapus data opname SEED sebelumnya beserta adjustment seed, kemudian membuat ulang.                                                                                                                                     |
+| `--force`                         | **Jangan digunakan untuk saat ini.** Seharusnya hanya melewati blocker ketidaksesuaian item, tetapi logika di kode terbalik sehingga blocker lain (termasuk import FAILED, PARTIAL, atau PROCESSING) yang justru dilewati. |
+| `--no-carry`                      | Tidak menggunakan selisih opname sebelumnya sebagai saldo pembuka periode berikutnya.                                                                                                                                      |
+| `--user=username`                 | Menentukan akun pembuat data. Default menggunakan owner aktif pertama.                                                                                                                                                     |
+
+**Penting:** Jalankan import seluruh transaksi Excel terlebih dahulu sebelum menjalankan seed stock opname. Perhitungan stock opname membutuhkan riwayat mutasi stok yang sudah tersedia di database.
+
+### 5.4. Seed Data WhatsApp
+
+File:
+
+```text
+src/seed/seed-wa.ts
+```
+
+File sumber:
+
+```text
+src/seed/WaMessage.csv
+src/seed/OrderDraft.csv
+src/seed/AiLog.csv
+```
+
+Script ini digunakan untuk mengimpor data pendukung WhatsApp dan AI, meliputi:
+
+- WaMessage
+- OrderDraft
+- AiLog
+
+Jalankan:
+
+```bash
+npx tsx src/seed/seed-wa.ts
+```
+
+Seed ini digunakan untuk memasukkan data dummy WhatsApp dan AI yang telah disiapkan dalam format CSV.
+
+## 6. Alur Eksekusi ETL
+
+Urutan proses ETL yang disarankan:
+
+```text
+Persiapan Environment
+        |
+        v
+Generate Prisma Client
+        |
+        v
+Database Migration
+        |
+        v
+Seed Master Data
+        |
+        v
+Dry Run Import Transaksi
+        |
+        v
+Import Transaksi Excel
+        |
+        v
+Dry Run Stock Opname
+        |
+        v
+Apply Stock Opname
+        |
+        v
+Seed Data WhatsApp (Opsional)
+        |
+        v
+Verifikasi Database
+```
+
+## 7. Mekanisme Pencatatan Stok
+
+Seluruh perubahan stok dicatat melalui tabel `StockMovement` sebagai ledger mutasi stok.
+
+Jenis mutasi yang digunakan:
+
+| Movement Type | Keterangan                                             |
+| ------------- | ------------------------------------------------------ |
+| `INITIAL`     | Stok awal bahan baku.                                  |
+| `STOCK_IN`    | Penambahan stok dari pembelian atau stok masuk.        |
+| `SALE`        | Pengurangan stok berdasarkan penjualan dan resep menu. |
+| `REJECT`      | Pengurangan stok akibat barang atau menu yang ditolak. |
+| `ADJUSTMENT`  | Penyesuaian stok berdasarkan hasil stock opname.       |
+
+Saldo stok dihitung berdasarkan akumulasi mutasi stok pada masing-masing cabang dan bahan baku.
+
+Pada proses stock opname:
+
+- `grossQty` merupakan stok pembuka ditambah seluruh mutasi masuk.
+- `usedQty` merupakan total mutasi keluar.
+- `systemQty` merupakan stok sistem sebelum penyesuaian.
+- `physicalQty` merupakan stok aktual berdasarkan laporan opname.
+- `diff` merupakan selisih stok aktual dengan stok sistem.
+
+Rumus:
+
+```text
 systemQty = grossQty - usedQty
-diff      = stok aktual - systemQty
+
+diff = physicalQty - systemQty
 ```
 
-Penentuan anomali tidak dilakukan oleh proses ini (`isAnomaly` diisi `false`, artinya belum dianalisis).
+Jika adjustment diterapkan, saldo ledger disesuaikan agar sama dengan stok aktual.
 
-## Pemecahan Masalah
+## 8. Verifikasi Hasil ETL
 
-| Pesan / gejala                                       | Tindakan                                                                             |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| `ENOENT: no such file or directory`                  | Periksa path file Excel                                                              |
-| `Cabang dengan code ... tidak ada`                   | Jalankan seed terlebih dahulu                                                        |
-| `Nama menu berikut tidak ditemukan`                  | Tambahkan menu atau alias, atau `MENU_OVERRIDES`                                     |
-| `Ruangan berikut tidak dikenali`                     | Tambahkan ke `ROOM_MAP`                                                              |
-| `File ini sudah pernah diimpor`                      | Normal. Gunakan `--force` hanya jika mutasi perlu dilengkapi                         |
-| `opname SEED sudah ada`                              | Gunakan `--replace`                                                                  |
-| `ADJ ≠ DIFF`                                         | Transaksi dibatalkan. Periksa mutasi stok bahan tersebut                             |
-| Opsi seperti `--dry-run` tidak terbaca di PowerShell | Gunakan Command Prompt, atau `npx tsx src/import/import-sales.ts "<file>" --dry-run` |
+Setelah seluruh proses selesai, lakukan pemeriksaan terhadap database.
+
+Beberapa tabel utama yang perlu diperiksa:
+
+| Tabel           | Pemeriksaan                                  |
+| --------------- | -------------------------------------------- |
+| Branch          | Kelengkapan kedua cabang.                    |
+| User            | Kelengkapan akun pengguna dan relasi cabang. |
+| Ingredient      | Master bahan baku dan satuannya.             |
+| Menu            | Master menu.                                 |
+| RecipeItem      | Komposisi bahan setiap menu.                 |
+| Sale            | Jumlah transaksi yang berhasil diimpor.      |
+| SaleItem        | Detail menu dan kuantitas penjualan.         |
+| StockIn         | Riwayat stok masuk.                          |
+| StockMovement   | Kelengkapan mutasi stok.                     |
+| StockOpname     | Riwayat periode stock opname.                |
+| StockOpnameItem | Perbandingan stok sistem dan aktual.         |
+| ImportBatch     | Status setiap proses import.                 |
+| ImportRecord    | Catatan identifikasi data sumber.            |
+
+Pastikan tidak ada transaksi duplikat, mutasi stok yang hilang, atau saldo stok yang tidak sesuai dengan hasil rekonsiliasi.
+
+## 9. Troubleshooting
+
+### Import Penjualan
+
+| Pesan / Gejala                                 | Solusi                                                                                        |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `Cannot find module 'D:/...'`                  | Di `import-sales.ts`, ubah path import parser menjadi `"./sales-excel-parser"`.               |
+| `Kode cabang tidak terbaca`                    | Awali nama file dengan `SW_1` atau `SW_2`, atau gunakan `--branch`.                           |
+| `Cabang dengan code ... tidak ada di database` | Jalankan `seed.ts`.                                                                           |
+| `... masalah di Excel, tidak ada yang ditulis` | Perbaiki sheet dan baris yang disebutkan.                                                     |
+| `Nama menu berikut tidak ditemukan`            | Tambahkan menu atau alias di `seed.ts` lalu jalankan ulang, atau petakan di `MENU_OVERRIDES`. |
+| `Ruangan berikut tidak dikenali`               | Tambahkan pemetaan di `ROOM_MAP`.                                                             |
+| `tidak ada resep / bahan` pada reject          | Tambahkan resep menu di `seed.ts` lalu jalankan ulang.                                        |
+| `File ini sudah pernah diimpor`                | File sudah COMPLETED. Gunakan `--force` hanya untuk melengkapi mutasi stok.                   |
+| Status batch `PARTIAL` atau `FAILED`           | Perbaiki penyebabnya lalu jalankan ulang dengan **nama file yang sama**.                      |
+
+### Stock Opname
+
+| Pesan / Gejala                                | Solusi                                               |
+| --------------------------------------------- | ---------------------------------------------------- |
+| `Belum ada ImportBatch COMPLETED`             | Selesaikan import penjualan cabang tersebut.         |
+| `Sale terakhir ... < tanggal opname terakhir` | Import file penjualan yang belum masuk.              |
+| `opname SEED sudah ada`                       | Gunakan `--replace` jika memang ingin membuat ulang. |
+| `item tidak cocok`                            | Tambahkan pemetaan di `ALIAS_OVERRIDES`.             |
+
+## 10. Catatan Penting
+
+- Selalu gunakan file Excel yang sudah melalui proses cleaning.
+- Pastikan nama menu dan bahan baku sudah sesuai dengan master data atau alias yang tersedia.
+- Pastikan mapping cabang sudah benar sebelum menjalankan import.
+- Jalankan dry run sebelum proses yang melakukan perubahan pada database.
+- Import transaksi harus dilakukan sebelum import stock opname.
+- Jangan menjalankan `--replace` tanpa memastikan konsekuensi penghapusan data opname seed sebelumnya.
+- Simpan file sumber Excel dan laporan stock opname sebagai dokumentasi proses ETL.
+- Jangan membagikan kredensial database dalam repository publik.
