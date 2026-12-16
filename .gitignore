@@ -29,3 +29,5 @@
 **/*.temp
 **/*.swp
 **/*.swo
+
+**/.vscode/
