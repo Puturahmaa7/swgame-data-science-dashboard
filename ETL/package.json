@@ -1,0 +1,28 @@
+{
+  "name": "sw-game-etl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ETL data transaksi dan stok SW Game",
+  "scripts": {
+    "import:sales": "tsx src/import/import-sales.ts",
+    "seed:seed": "tsx src/seed/seed.ts",
+    "seed": "tsx src/seed/seed.ts",
+    "seed:opname": "tsx src/seed/seed-stock-opname.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@prisma/prisma7": "^7.10.1",
+    "csv-parse": "^7.0.3",
+    "prisma": "^6.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2"
+  }
+}
