@@ -1,0 +1,579 @@
+"id","branchId","waNumber","waMessageId","rawText","parsedJson","reply","aiStatus","status","saleId","createdAt","updatedAt","messageId"
+"1","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYFDNBN0JEMDEwRDZGNzc2QTY2N0Y5AA==","pesan aqua 1, milo kak","{""items"":[{""menuId"":10,""name"":""AQUA"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":14,""name"":""MILO"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":12000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x AQUA = Rp5.000
+- 1x MILO = Rp7.000
+Total: Rp12.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-05 23:29:56.909","2026-12-05 23:29:56.909","2"
+"2","1","628219567418","wamid.HBgMNjI4MjE5NTY3NDE4FQIAEhggOEFCODc4NkY1NTAzQzdFNDAyMjkwNjNFNTVCRTQwQzcA","mau pesan 2 mi kuah double telor + ahh 2 + bakso x2 + rotbar keju","{""items"":[{""menuId"":31,""name"":""MI KUAH DOUBLE TELOR"",""qty"":2,""price"":17000,""subtotal"":34000},{""menuId"":34,""name"":""AHH"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":62,""name"":""BAKSO"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":53,""name"":""ROTBAR KEJU"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":52000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x MI KUAH DOUBLE TELOR = Rp34.000
+- 2x AHH = Rp2.000
+- 2x BAKSO = Rp2.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp52.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 00:14:00.836","2026-12-06 00:14:00.836","4"
+"3","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBRjk5Qjk2RjI2MjkxN0E3RUI0AA==","telor x2 + 3 air es + mi double kak","{""items"":[{""menuId"":38,""name"":""TELOR"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":7,""name"":""AIR ES"",""qty"":3,""price"":4000,""subtotal"":12000},{""menuId"":16,""name"":""MI DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":32000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 3x AIR ES = Rp12.000
+- 1x MI DOUBLE = Rp14.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 00:15:50.706","2026-12-06 00:15:50.706","5"
+"4","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYIDg1RDdCMDQ1NjJFNTI5M0ExNEY2RUMwMkVDRkMzMjFGAA==","PESAN ES SUSU, TICTAC 1, NASI, EXTRAJOS 3 KAK","{""items"":[{""menuId"":117,""name"":""ES SUSU"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":103,""name"":""TICTAC"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":97,""name"":""NASI"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":81,""name"":""EXTRAJOSS"",""qty"":3,""price"":5000,""subtotal"":15000}],""total"":27000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x ES SUSU = Rp5.000
+- 1x TICTAC = Rp2.000
+- 1x NASI = Rp5.000
+- 3x EXTRAJOSS = Rp15.000
+Total: Rp27.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 00:55:14.532","2026-12-06 00:55:14.532","9"
+"5","2","628959324986","wamid.HBgMNjI4OTU5MzI0OTg2FQIAEhgUM0E5QjM5NTIxQUNDNjcyQTQxNTYA","mau pesan crunchy","{""items"":[{""menuId"":98,""name"":""GARUDA CRUNCHY"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":3000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x GARUDA CRUNCHY = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 01:16:41.023","2026-12-06 01:16:41.023","11"
+"6","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYIEFGQkVFODQ1QUI0MTUwQzQwOEI5RjRBOUUxQTEwMEQ3AA==","1 momogi + white coffe 3, white coffee jangan terlalu manis ya bang","{""items"":[{""menuId"":70,""name"":""MOMOGI"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":114,""name"":""WHITE COFFEE"",""qty"":3,""price"":8000,""subtotal"":24000}],""total"":25000,""note"":""white coffee jangan terlalu manis""}","Pesanan kamu sudah kami catat:
+- 1x MOMOGI = Rp1.000
+- 3x WHITE COFFEE = Rp24.000
+Total: Rp25.000
+Catatan: white coffee jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 01:27:38.308","2026-12-06 01:27:38.308","12"
+"7","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhggNEIxODVFNUIxMTk2MjBBNjQwMzA3NDU0Nzc1MzUyQUIA","KAK SUSU + MIX PLATER + TEH TARIK YA","{""items"":[{""menuId"":119,""name"":""SUSU"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":80,""name"":""MIX PLATER"",""qty"":1,""price"":18000,""subtotal"":18000},{""menuId"":77,""name"":""TEH TARIK"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":30000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SUSU = Rp5.000
+- 1x MIX PLATER = Rp18.000
+- 1x TEH TARIK = Rp7.000
+Total: Rp30.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 01:51:59.678","2026-12-06 01:51:59.678","13"
+"8","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYIDUzNzBCMEYxQjdERTA3RTE3MkJEQzREMDU5MzEzM0YwAA==","mau pesan fanta 2 sama mie goreng 🙏","{""items"":[{""menuId"":118,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":75,""name"":""MIGOR"",""qty"":1,""price"":8000,""subtotal"":8000}],""total"":22000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+- 1x MIGOR = Rp8.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 01:57:03.136","2026-12-06 01:57:03.136","14"
+"9","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggMTY1MzA2NkYzRDlGNjVCNkE3OUE3NDRFMTBERjJERDUA","min bakso 🙏","{""items"":[{""menuId"":124,""name"":""BAKSO"",""qty"":1,""price"":1000,""subtotal"":1000}],""total"":1000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x BAKSO = Rp1.000
+Total: Rp1.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 02:11:15.742","2026-12-06 02:11:15.742","15"
+"10","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhggRjA1MkU4MEJGNkJEMzYzRDREQThGQkE3MTAxQ0ExN0QA","order chiki ball 1, 1 ahh, mi kuah telor 2, mi kuah telor kuahnya dikit","{""items"":[{""menuId"":120,""name"":""CHIKI BALL"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":96,""name"":""AHH"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":92,""name"":""MI KUAH TELOR"",""qty"":2,""price"":11000,""subtotal"":22000}],""total"":26000,""note"":""mi kuah telor kuahnya dikit""}","Pesanan kamu sudah kami catat:
+- 1x CHIKI BALL = Rp3.000
+- 1x AHH = Rp1.000
+- 2x MI KUAH TELOR = Rp22.000
+Total: Rp26.000
+Catatan: mi kuah telor kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 02:49:27.974","2026-12-06 02:49:27.974","17"
+"11","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIEIwM0E5OTYzNjgzRjhEQjNERDVENkMzRDlEQkUyNzJGAA==","pesan 2 rotbar mix, rotbar mix dipotong kecil-kecil","{""items"":[{""menuId"":48,""name"":""ROTBAR MIX"",""qty"":2,""price"":16000,""subtotal"":32000}],""total"":32000,""note"":""rotbar mix dipotong kecil-kecil""}","Pesanan kamu sudah kami catat:
+- 2x ROTBAR MIX = Rp32.000
+Total: Rp32.000
+Catatan: rotbar mix dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:27:08.932","2026-12-06 07:27:08.932","18"
+"12","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBQTEwNDQxODc1QUNGQkJDNTM1AA==","sprite 1 makasih","{""items"":[{""menuId"":85,""name"":""SPRITE"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":7000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SPRITE = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:32:11.817","2026-12-06 07:32:11.817","19"
+"13","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhgUM0E1QzZBMkE4MUEyODY2NDk1MDcA","migor, floridina x2, migor pedas ya","{""items"":[{""menuId"":75,""name"":""MIGOR"",""qty"":1,""price"":8000,""subtotal"":8000},{""menuId"":84,""name"":""FLORIDINA"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":18000,""note"":""migor pedas""}","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 2x FLORIDINA = Rp10.000
+Total: Rp18.000
+Catatan: migor pedas
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:40:32.085","2026-12-06 07:40:32.085","21"
+"14","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhgUM0EzQzY2QkI4MDYxM0Y5NDU2QjEA","MIN ROSTA, MI TELOR KAK","{""items"":[{""menuId"":102,""name"":""ROSTA"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":73,""name"":""MI TELOR"",""qty"":1,""price"":11000,""subtotal"":11000}],""total"":13000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x ROSTA = Rp2.000
+- 1x MI TELOR = Rp11.000
+Total: Rp13.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:41:40.786","2026-12-06 07:41:40.786","22"
+"15","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggQTE3QzEwQkU0MDdDNEU5MDlFMTg0NUM0RUY2N0VGNjYA","pesan rice bowl sama aqua sama tictac 3","{""items"":[{""menuId"":82,""name"":""RICE BOWL"",""qty"":1,""price"":15000,""subtotal"":15000},{""menuId"":72,""name"":""AQUA"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":103,""name"":""TICTAC"",""qty"":3,""price"":2000,""subtotal"":6000}],""total"":26000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 1x AQUA = Rp5.000
+- 3x TICTAC = Rp6.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:42:18.248","2026-12-06 07:42:18.248","23"
+"16","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYFDNBOTBCMjFEN0Q5QURBOEMwQzc4AA==","1 cola + 1 kopi + 2 milo kak","{""items"":[{""menuId"":27,""name"":""COLA"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":46,""name"":""KOPI"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":14,""name"":""MILO"",""qty"":2,""price"":7000,""subtotal"":14000}],""total"":26000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x COLA = Rp7.000
+- 1x KOPI = Rp5.000
+- 2x MILO = Rp14.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 07:44:40.554","2026-12-06 07:44:40.554","25"
+"17","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhggRjU2QjAwNzg5OTkxMDU2OTg2NThFQjE1MzQxMjg1OEQA","pesan pucuk, teh tarik x2","{""items"":[{""menuId"":68,""name"":""TEH PUCUK"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":77,""name"":""TEH TARIK"",""qty"":2,""price"":7000,""subtotal"":14000}],""total"":19000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TEH PUCUK = Rp5.000
+- 2x TEH TARIK = Rp14.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:13:26.175","2026-12-06 08:13:26.175","26"
+"18","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYIDgwMEFERENFRTYxQTREMUM3MzhGQTAyRTA5M0M5M0UyAA==","floridina 2, 1 mi double","{""items"":[{""menuId"":84,""name"":""FLORIDINA"",""qty"":2,""price"":5000,""subtotal"":10000},{""menuId"":78,""name"":""MI DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":24000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x FLORIDINA = Rp10.000
+- 1x MI DOUBLE = Rp14.000
+Total: Rp24.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:16:41.460","2026-12-06 08:16:41.460","27"
+"19","2","628951136605","wamid.HBgMNjI4OTUxMTM2NjA1FQIAEhggRDJGOTg5REE4NzNDNEIwNzU0OEY5RkU3OTJEMjkxRTcA","1 es teh, es teh es dikit ya bang","{""items"":[{""menuId"":107,""name"":""ES TEH"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":5000,""note"":""es teh es dikit""}","Pesanan kamu sudah kami catat:
+- 1x ES TEH = Rp5.000
+Total: Rp5.000
+Catatan: es teh es dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:19:08.079","2026-12-06 08:19:08.079","28"
+"20","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhggNzE2NjM0QTgwRTNBRTAwNTE3QjUyRjQzMkM3Qzk2NzEA","1 beng beng ya bang","{""items"":[{""menuId"":37,""name"":""BENG BENG"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":3000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x BENG BENG = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:21:12.743","2026-12-06 08:21:12.743","29"
+"21","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhggMUI5NTcwMTM2MTQxQ0Y1RTRCNkIwRkRFQkNCQTNFNEUA","2 tictac + 2 snack 2000 + mix plater x2, mix plater pedas","{""items"":[{""menuId"":103,""name"":""TICTAC"",""qty"":2,""price"":2000,""subtotal"":4000},{""menuId"":65,""name"":""SNACK 2000"",""qty"":2,""price"":2000,""subtotal"":4000},{""menuId"":80,""name"":""MIX PLATER"",""qty"":2,""price"":18000,""subtotal"":36000}],""total"":44000,""note"":""mix plater pedas""}","Pesanan kamu sudah kami catat:
+- 2x TICTAC = Rp4.000
+- 2x SNACK 2000 = Rp4.000
+- 2x MIX PLATER = Rp36.000
+Total: Rp44.000
+Catatan: mix plater pedas
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:24:27.467","2026-12-06 08:24:27.467","30"
+"22","1","6281355812657","wamid.HBgNNjI4MTM1NTgxMjY1NxUCABIYIDQ1MUYwRkJBMTkzQkM0QzVEM0JFM0IyRkU3NEY1RDI4AA==","order rotbar coklat x2
+1 aquaa
+mi kuah telor
+rotbar coklat dipotong kecil-kecil","{""items"":[{""menuId"":43,""name"":""ROTBAR COKLAT"",""qty"":2,""price"":14000,""subtotal"":28000},{""menuId"":10,""name"":""AQUA"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":30,""name"":""MI KUAH TELOR"",""qty"":1,""price"":11000,""subtotal"":11000}],""total"":44000,""note"":""rotbar coklat dipotong kecil-kecil""}","Pesanan kamu sudah kami catat:
+- 2x ROTBAR COKLAT = Rp28.000
+- 1x AQUA = Rp5.000
+- 1x MI KUAH TELOR = Rp11.000
+Total: Rp44.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:30:53.078","2026-12-06 08:30:53.078","31"
+"23","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0FDMzQ2QTI5QzUwODU0OUM0NDMA","bakso sama 1 aires sama 1 rotbar keju","{""items"":[{""menuId"":124,""name"":""BAKSO"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":69,""name"":""AIR ES"",""qty"":1,""price"":4000,""subtotal"":4000},{""menuId"":115,""name"":""ROTBAR KEJU"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":19000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x BAKSO = Rp1.000
+- 1x AIR ES = Rp4.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 08:46:00.437","2026-12-06 08:46:00.437","32"
+"24","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIDRDRTEzMjc1MzQwODk2Qzc4MEZFOTQwNjQ2MTc1MTYxAA==","min sprite 2, 1 cola, es susu 1, es susu esnya dipisah ya bang","{""items"":[{""menuId"":85,""name"":""SPRITE"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":89,""name"":""COLA"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":117,""name"":""ES SUSU"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":26000,""note"":""es susu esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x SPRITE = Rp14.000
+- 1x COLA = Rp7.000
+- 1x ES SUSU = Rp5.000
+Total: Rp26.000
+Catatan: es susu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 09:26:53.922","2026-12-06 09:26:53.922","33"
+"25","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhgUM0E4NDZBMzAwRDZEMDE5RDQyM0EA","min sosis
+susu 1 ya","{""items"":[{""menuId"":113,""name"":""SOSIS"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":119,""name"":""SUSU"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":7000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 1x SUSU = Rp5.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 10:10:03.066","2026-12-06 10:10:03.066","35"
+"26","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYIEU2QkZGRkI4N0FCRENENzZFMUUyNzdBQzkxNjUyNTQ2AA==","bang rotbar coklat 3 sama fanta x2, rotbar coklat dipotong kecil-kecil","{""items"":[{""menuId"":43,""name"":""ROTBAR COKLAT"",""qty"":3,""price"":14000,""subtotal"":42000},{""menuId"":56,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000}],""total"":56000,""note"":""rotbar coklat dipotong kecil-kecil""}","Pesanan kamu sudah kami catat:
+- 3x ROTBAR COKLAT = Rp42.000
+- 2x FANTA = Rp14.000
+Total: Rp56.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 10:22:13.720","2026-12-06 10:22:13.720","36"
+"27","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBRTgxMjNDNUExOEUzNTQ2NEYzAA==","order chitato x2, esbatu, teh","{""items"":[{""menuId"":63,""name"":""CHITATO"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":67,""name"":""ES BATU"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":66,""name"":""TEH HANGAT"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":14000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x CHITATO = Rp6.000
+- 1x ES BATU = Rp3.000
+- 1x TEH HANGAT = Rp5.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 10:22:19.468","2026-12-06 10:22:19.468","37"
+"28","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIEM4NjQ1Q0NDQkNDRDM0MjQ4RTIxRUM3NzFDQUE0RjJGAA==","order white coffe 2
+2 aqua
+mix plater 1
+white coffee gula dikit 🙏","{""items"":[{""menuId"":52,""name"":""WHITE COFFEE"",""qty"":2,""price"":8000,""subtotal"":16000},{""menuId"":10,""name"":""AQUA"",""qty"":2,""price"":5000,""subtotal"":10000},{""menuId"":18,""name"":""MIX PLATER"",""qty"":1,""price"":18000,""subtotal"":18000}],""total"":44000,""note"":""white coffee gula dikit""}","Pesanan kamu sudah kami catat:
+- 2x WHITE COFFEE = Rp16.000
+- 2x AQUA = Rp10.000
+- 1x MIX PLATER = Rp18.000
+Total: Rp44.000
+Catatan: white coffee gula dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 10:33:11.216","2026-12-06 10:33:11.216","39"
+"29","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYFDNBNThFQkIxOTBCMzdBMTc5QTQ1AA==","min rotbar coklat 1, mie double telor x3, 1 floridina, rotbar coklat dipotong kecil-kecil 🙏","{""items"":[{""menuId"":105,""name"":""ROTBAR COKLAT"",""qty"":1,""price"":14000,""subtotal"":14000},{""menuId"":86,""name"":""MI DOUBLE TELOR"",""qty"":3,""price"":17000,""subtotal"":51000},{""menuId"":84,""name"":""FLORIDINA"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":70000,""note"":""rotbar coklat dipotong kecil-kecil""}","Pesanan kamu sudah kami catat:
+- 1x ROTBAR COKLAT = Rp14.000
+- 3x MI DOUBLE TELOR = Rp51.000
+- 1x FLORIDINA = Rp5.000
+Total: Rp70.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 11:10:48.015","2026-12-06 11:10:48.015","41"
+"30","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYFDNBODI2QTRFRThFMkU4REMzMzM2AA==","BANG ES BATU 1 SAMA 2 BENG DRINK SAMA GARUDA PILUS 1 KAK","{""items"":[{""menuId"":67,""name"":""ES BATU"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":91,""name"":""DRINK BENG BENG"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":94,""name"":""GARUDA PILUS"",""qty"":1,""price"":2000,""subtotal"":2000}],""total"":19000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x ES BATU = Rp3.000
+- 2x DRINK BENG BENG = Rp14.000
+- 1x GARUDA PILUS = Rp2.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 11:20:36.976","2026-12-06 11:20:36.976","43"
+"31","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggQTE1OEFENkJFQUQ0QTE4MjIwQjZCMzQ4NTgwOUMzMTAA","min 2 mi kuah telor, mi kuah telor telor setengah matang","{""items"":[{""menuId"":92,""name"":""MI KUAH TELOR"",""qty"":2,""price"":11000,""subtotal"":22000}],""total"":22000,""note"":""mi kuah telor telor setengah matang""}","Pesanan kamu sudah kami catat:
+- 2x MI KUAH TELOR = Rp22.000
+Total: Rp22.000
+Catatan: mi kuah telor telor setengah matang
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 11:42:45.117","2026-12-06 11:42:45.117","45"
+"32","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYIDQ2RkIwQjNDRjRBQkVFOEVFQ0ZBOUU0RTcwMkM1MzI1AA==","min 2 fanta 🙏","{""items"":[{""menuId"":56,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000}],""total"":14000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 12:45:54.316","2026-12-06 12:45:54.316","49"
+"33","2","628959324986","wamid.HBgMNjI4OTU5MzI0OTg2FQIAEhgUM0FERTIyOTdBNzc1RDU1NzJBNUIA","min beng drink 1","{""items"":[{""menuId"":91,""name"":""DRINK BENG BENG"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":7000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x DRINK BENG BENG = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 12:55:07.530","2026-12-06 12:55:07.530","52"
+"34","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYFDNBRTM1NzhGNzQ3MDhGMjI4NTczAA==","garuda pilus 1 sama jetz sama sip 1 sama 1 rotbar coklat makasih","{""items"":[{""menuId"":94,""name"":""GARUDA PILUS"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":123,""name"":""JETZ"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":64,""name"":""SIIP"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":105,""name"":""ROTBAR COKLAT"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":20000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x GARUDA PILUS = Rp2.000
+- 1x JETZ = Rp3.000
+- 1x SIIP = Rp1.000
+- 1x ROTBAR COKLAT = Rp14.000
+Total: Rp20.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 13:21:43.119","2026-12-06 13:21:43.119","55"
+"35","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0E2MDMwRTU2Njg1QjA2NzA3QjQA","teh tarik
+1 nasi","{""items"":[{""menuId"":15,""name"":""TEH TARIK"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":35,""name"":""NASI"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":12000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TEH TARIK = Rp7.000
+- 1x NASI = Rp5.000
+Total: Rp12.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 13:36:58.924","2026-12-06 13:36:58.924","56"
+"36","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBOUVDMjVBRkUxRTA3NTI2MjRCAA==","bang 2 esbatu, garuda crunchy x3","{""items"":[{""menuId"":5,""name"":""ES BATU"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":36,""name"":""GARUDA CRUNCHY"",""qty"":3,""price"":3000,""subtotal"":9000}],""total"":15000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x ES BATU = Rp6.000
+- 3x GARUDA CRUNCHY = Rp9.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 14:23:06.279","2026-12-06 14:23:06.279","57"
+"37","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0FBNjIyNDIxN0IzRDlGMkE2NzYA","sosis 1 sama 2 kentang","{""items"":[{""menuId"":51,""name"":""SOSIS"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":9,""name"":""KENTANG"",""qty"":2,""price"":12000,""subtotal"":24000}],""total"":26000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 2x KENTANG = Rp24.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 14:55:01.645","2026-12-06 14:55:01.645","58"
+"38","1","6281239067549","wamid.HBgNNjI4MTIzOTA2NzU0ORUCABIYIDNDMDk4Rjc3MjY3NkEyQzUwMUE0MUM3RERCMTE1QTJCAA==","1 JETZ + 1 MI KUAH DOUBLE YA BANG","{""items"":[{""menuId"":61,""name"":""JETZ"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":44,""name"":""MI KUAH DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":17000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x JETZ = Rp3.000
+- 1x MI KUAH DOUBLE = Rp14.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 15:34:11.274","2026-12-06 15:34:11.274","61"
+"39","1","6281355812657","wamid.HBgNNjI4MTM1NTgxMjY1NxUCABIYFDNBQUZGRTI5MEY3QkU4NDAyNTREAA==","min teh hangat x2","{""items"":[{""menuId"":4,""name"":""TEH HANGAT"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TEH HANGAT = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 15:51:16.914","2026-12-06 15:51:16.914","62"
+"40","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYIDJFMTFGNkE3NjAzNDAwRTRBRTkzNUMyRUMxQzdEM0VEAA==","1 snack 2000
+2 mi goreng","{""items"":[{""menuId"":65,""name"":""SNACK 2000"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":75,""name"":""MIGOR"",""qty"":2,""price"":8000,""subtotal"":16000}],""total"":18000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SNACK 2000 = Rp2.000
+- 2x MIGOR = Rp16.000
+Total: Rp18.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 16:31:10.285","2026-12-06 16:31:10.285","66"
+"41","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhggNjUzQ0UwQTUxNkZGMTBGREY5QTdDMThCMDIyMkE0QzAA","order omlet ya bang","{""items"":[{""menuId"":26,""name"":""OMLET"",""qty"":1,""price"":15000,""subtotal"":15000}],""total"":15000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x OMLET = Rp15.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 16:33:19.630","2026-12-06 16:33:19.630","67"
+"42","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIDFCNUY0OTMzMEMzREZFRjJCNjlFNzczOTEyQjI3REY2AA==","mi kuah 3 + siip 2 ya bang","{""items"":[{""menuId"":17,""name"":""MI KUAH"",""qty"":3,""price"":8000,""subtotal"":24000},{""menuId"":2,""name"":""SIIP"",""qty"":2,""price"":1000,""subtotal"":2000}],""total"":26000,""note"":null}","Pesanan kamu sudah kami catat:
+- 3x MI KUAH = Rp24.000
+- 2x SIIP = Rp2.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 16:47:46.995","2026-12-06 16:47:46.995","68"
+"43","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhggQjk2RTNENTY4QzQwMkQ1Qzg5QjI1MzFERUI1MTBFQzkA","kak sosis
+mi kuah double telor x2
+chitato 3 kak","{""items"":[{""menuId"":51,""name"":""SOSIS"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":31,""name"":""MI KUAH DOUBLE TELOR"",""qty"":2,""price"":17000,""subtotal"":34000},{""menuId"":1,""name"":""CHITATO"",""qty"":3,""price"":3000,""subtotal"":9000}],""total"":45000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 2x MI KUAH DOUBLE TELOR = Rp34.000
+- 3x CHITATO = Rp9.000
+Total: Rp45.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 17:56:28.600","2026-12-06 17:56:28.600","72"
+"44","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEQwN0FEQkIxNTY2NTgwNDMxNEExM0I0N0MzMjlFOEFGAA==","MIN MI KUAH DOUBLE","{""items"":[{""menuId"":44,""name"":""MI KUAH DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":14000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI KUAH DOUBLE = Rp14.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 18:56:56.419","2026-12-06 18:56:56.419","76"
+"45","1","628219567418","wamid.HBgMNjI4MjE5NTY3NDE4FQIAEhgUM0FFMDFDRTg3QzI1MzRDQkE5MzYA","kak 1 mi kuah double sama chitato","{""items"":[{""menuId"":44,""name"":""MI KUAH DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000},{""menuId"":1,""name"":""CHITATO"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":17000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI KUAH DOUBLE = Rp14.000
+- 1x CHITATO = Rp3.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 20:05:16.025","2026-12-06 20:05:16.025","79"
+"46","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBOUI0NEZBRjlERjY3RjBCMTI2AA==","kak susu x2, susu gula dikit makasih","{""items"":[{""menuId"":57,""name"":""SUSU"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":""susu gula dikit""}","Pesanan kamu sudah kami catat:
+- 2x SUSU = Rp10.000
+Total: Rp10.000
+Catatan: susu gula dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 20:08:59.857","2026-12-06 20:08:59.857","80"
+"47","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYIDg2RjA0MUI5OUZFMzJFNUJGNjU2NTQxQzE5NTI1REZCAA==","bang ahh x2, 1 white coffe, white coffee jangan terlalu manis","{""items"":[{""menuId"":96,""name"":""AHH"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":114,""name"":""WHITE COFFEE"",""qty"":1,""price"":8000,""subtotal"":8000}],""total"":10000,""note"":""white coffee jangan terlalu manis""}","Pesanan kamu sudah kami catat:
+- 2x AHH = Rp2.000
+- 1x WHITE COFFEE = Rp8.000
+Total: Rp10.000
+Catatan: white coffee jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 20:46:08.850","2026-12-06 20:46:08.850","81"
+"48","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYFDNBOUZDRDQzNzQzOUU4NENERkE2AA==","kak 2 rosta kak","{""items"":[{""menuId"":102,""name"":""ROSTA"",""qty"":2,""price"":2000,""subtotal"":4000}],""total"":4000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x ROSTA = Rp4.000
+Total: Rp4.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 21:30:16.853","2026-12-06 21:30:16.853","82"
+"49","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhgUM0FGMDE0QUE4QzAwODJDMkY0MjQA","mi double telor ya","{""items"":[{""menuId"":86,""name"":""MI DOUBLE TELOR"",""qty"":1,""price"":17000,""subtotal"":17000}],""total"":17000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI DOUBLE TELOR = Rp17.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 21:37:14.488","2026-12-06 21:37:14.488","84"
+"50","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBNTU4QUI4QjJGRTc3NzIxMDVEAA==","bang marsu","{""items"":[{""menuId"":33,""name"":""MARSU"",""qty"":1,""price"":8000,""subtotal"":8000}],""total"":8000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MARSU = Rp8.000
+Total: Rp8.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 21:49:02.004","2026-12-06 21:49:02.004","85"
+"51","1","6287884280189","wamid.HBgNNjI4Nzg4NDI4MDE4ORUCABIYFDNBRkI1RjdDRkQ5RUMyMjk5ODZDAA==","pesan mie kuah + 1 cocolatos + white cofe x2 kak","{""items"":[{""menuId"":17,""name"":""MI KUAH"",""qty"":1,""price"":8000,""subtotal"":8000},{""menuId"":50,""name"":""CHOCOLATOS"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":52,""name"":""WHITE COFFEE"",""qty"":2,""price"":8000,""subtotal"":16000}],""total"":25000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI KUAH = Rp8.000
+- 1x CHOCOLATOS = Rp1.000
+- 2x WHITE COFFEE = Rp16.000
+Total: Rp25.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 21:55:25.327","2026-12-06 21:55:25.327","87"
+"52","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBM0EzREQyNTMyMEM3QzEzNUJCAA==","kak omlet 1, 2 tictic, omlet setengah matang","{""items"":[{""menuId"":26,""name"":""OMLET"",""qty"":1,""price"":15000,""subtotal"":15000},{""menuId"":42,""name"":""TICTIC"",""qty"":2,""price"":3000,""subtotal"":6000}],""total"":21000,""note"":""omlet setengah matang""}","Pesanan kamu sudah kami catat:
+- 1x OMLET = Rp15.000
+- 2x TICTIC = Rp6.000
+Total: Rp21.000
+Catatan: omlet setengah matang
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 22:09:58.942","2026-12-06 22:09:58.942","88"
+"53","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBRkIyMEVFODJERkQ5RUIyRDA0AA==","min mi goreng + mi double telor","{""items"":[{""menuId"":13,""name"":""MIGOR"",""qty"":1,""price"":8000,""subtotal"":8000},{""menuId"":24,""name"":""MI DOUBLE TELOR"",""qty"":1,""price"":17000,""subtotal"":17000}],""total"":25000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 1x MI DOUBLE TELOR = Rp17.000
+Total: Rp25.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 22:42:02.557","2026-12-06 22:42:02.557","90"
+"54","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBMDRCMjlEMzhFRDQzQURCM0VDAA==","pesan 2 mie kuah, 1 goodtime, mi kuah kuahnya dikit","{""items"":[{""menuId"":17,""name"":""MI KUAH"",""qty"":2,""price"":8000,""subtotal"":16000},{""menuId"":59,""name"":""GOOD TIME"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":19000,""note"":""mi kuah kuahnya dikit""}","Pesanan kamu sudah kami catat:
+- 2x MI KUAH = Rp16.000
+- 1x GOOD TIME = Rp3.000
+Total: Rp19.000
+Catatan: mi kuah kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 22:50:46.061","2026-12-06 22:50:46.061","91"
+"55","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhgUM0FEQzk1NTRGRUNDRDlCNTMwRDkA","kak rosta, cola kak","{""items"":[{""menuId"":102,""name"":""ROSTA"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":89,""name"":""COLA"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":9000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x ROSTA = Rp2.000
+- 1x COLA = Rp7.000
+Total: Rp9.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 23:01:00.025","2026-12-06 23:01:00.025","92"
+"56","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYFDNBNjdDNDgwMTc0NTRGQzE2QkFFAA==","pesan kukubima 1 sama floridina, kukubima esnya dipisah","{""items"":[{""menuId"":101,""name"":""KUKUBIMA"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":84,""name"":""FLORIDINA"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":10000,""note"":""kukubima esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 1x KUKUBIMA = Rp5.000
+- 1x FLORIDINA = Rp5.000
+Total: Rp10.000
+Catatan: kukubima esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 23:05:38.935","2026-12-06 23:05:38.935","93"
+"57","1","628535248750","wamid.HBgMNjI4NTM1MjQ4NzUwFQIAEhggQTNFNUNGQjdFN0Y1QTRBMzNCQTU4RkZDQ0ZDNjZDREQA","min tictac 1
+omlet 2 ya","{""items"":[{""menuId"":41,""name"":""TICTAC"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":26,""name"":""OMLET"",""qty"":2,""price"":15000,""subtotal"":30000}],""total"":32000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TICTAC = Rp2.000
+- 2x OMLET = Rp30.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-06 23:23:27.473","2026-12-06 23:23:27.473","95"
+"58","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEZBRjg1NTk2NEM5Mzg1RThDNUUzQzI2ODMyMEI5NTIyAA==","ORDER CHIKY BALL SAMA PILUS KECIL 2 SAMA 1 GARUDA PILUS SAMA AIR ES 🙏","{""items"":[{""menuId"":58,""name"":""CHIKI BALL"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":28,""name"":""GARUDA PILUS KECIL"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":32,""name"":""GARUDA PILUS"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":7,""name"":""AIR ES"",""qty"":1,""price"":4000,""subtotal"":4000}],""total"":11000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x CHIKI BALL = Rp3.000
+- 2x GARUDA PILUS KECIL = Rp2.000
+- 1x GARUDA PILUS = Rp2.000
+- 1x AIR ES = Rp4.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 00:02:32.107","2026-12-07 00:02:32.107","97"
+"59","2","628951136605","wamid.HBgMNjI4OTUxMTM2NjA1FQIAEhgUM0E5MUM2QTBERkYxRjE1MjgyQ0YA","min 1 migor + twist","{""items"":[{""menuId"":75,""name"":""MIGOR"",""qty"":1,""price"":8000,""subtotal"":8000},{""menuId"":111,""name"":""TWIST"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":11000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 1x TWIST = Rp3.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 00:29:14.367","2026-12-07 00:29:14.367","99"
+"60","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBMjVCRTM3RERGMDFCQTYwNTQ4AA==","2 telor","{""items"":[{""menuId"":38,""name"":""TELOR"",""qty"":2,""price"":3000,""subtotal"":6000}],""total"":6000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 00:50:31.300","2026-12-07 00:50:31.300","101"
+"61","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhgUM0E4QzI1QTVCQ0FCQkE1NkRFMzYA","min es teh x2 makasih","{""items"":[{""menuId"":45,""name"":""ES TEH"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x ES TEH = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 00:54:09.761","2026-12-07 00:54:09.761","102"
+"62","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYFDNBQ0UxRjdDNkMyNzA1QUJGNUI0AA==","pesan sip
+goodday x2 kak","{""items"":[{""menuId"":2,""name"":""SIIP"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":21,""name"":""GOODDAY"",""qty"":2,""price"":7000,""subtotal"":14000}],""total"":15000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x SIIP = Rp1.000
+- 2x GOODDAY = Rp14.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:08:27.904","2026-12-07 01:08:27.904","103"
+"63","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYFDNBRTJCQjNGM0RCMjI5MjA2NzNBAA==","KAK GOOD TIME 2 + ES 3, ES BATU ESNYA DIPISAH KAK","{""items"":[{""menuId"":121,""name"":""GOOD TIME"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":67,""name"":""ES BATU"",""qty"":3,""price"":3000,""subtotal"":9000}],""total"":15000,""note"":""es batu esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x GOOD TIME = Rp6.000
+- 3x ES BATU = Rp9.000
+Total: Rp15.000
+Catatan: es batu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:12:26.111","2026-12-07 01:12:26.111","105"
+"64","1","6287875261848","wamid.HBgNNjI4Nzg3NTI2MTg0OBUCABIYFDNBNzI1MUNFMkRGODM1MURGMDQzAA==","2 rotbar coklat ya bang","{""items"":[{""menuId"":43,""name"":""ROTBAR COKLAT"",""qty"":2,""price"":14000,""subtotal"":28000}],""total"":28000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x ROTBAR COKLAT = Rp28.000
+Total: Rp28.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:20:41.438","2026-12-07 01:20:41.438","106"
+"65","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhggNkU0NTk3NDNEQzA2QzFDRDFENzkxNTA5NkY4NEQ4NEUA","order rice bowl 1
+momogi x2
+1 susu
+2 kukubima makasih","{""items"":[{""menuId"":82,""name"":""RICE BOWL"",""qty"":1,""price"":15000,""subtotal"":15000},{""menuId"":70,""name"":""MOMOGI"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":119,""name"":""SUSU"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":101,""name"":""KUKUBIMA"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":32000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 2x MOMOGI = Rp2.000
+- 1x SUSU = Rp5.000
+- 2x KUKUBIMA = Rp10.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:27:52.807","2026-12-07 01:27:52.807","107"
+"66","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBRTYxRThDQ0VBMzY1OTVCOEU0AA==","mau pesan 2 telor
+omlet 1","{""items"":[{""menuId"":38,""name"":""TELOR"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":26,""name"":""OMLET"",""qty"":1,""price"":15000,""subtotal"":15000}],""total"":21000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 1x OMLET = Rp15.000
+Total: Rp21.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:33:10.192","2026-12-07 01:33:10.192","108"
+"67","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBMTk1NkU4MzNGMzdBRkZDRkZDAA==","pesan rice bowl, momogi 2","{""items"":[{""menuId"":20,""name"":""RICE BOWL"",""qty"":1,""price"":15000,""subtotal"":15000},{""menuId"":8,""name"":""MOMOGI"",""qty"":2,""price"":1000,""subtotal"":2000}],""total"":17000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 2x MOMOGI = Rp2.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 01:55:41.085","2026-12-07 01:55:41.085","112"
+"68","1","6287875261848","wamid.HBgNNjI4Nzg3NTI2MTg0OBUCABIYIDI4NDg1MDNBNTFDRkI3M0M2ODEyMDM5QTQ0MUI0M0MxAA==","bakso x2, teh tarik 1, 2 mi kuah, rosta x3, mi kuah kuahnya dikit kak","{""items"":[{""menuId"":62,""name"":""BAKSO"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":15,""name"":""TEH TARIK"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":17,""name"":""MI KUAH"",""qty"":2,""price"":8000,""subtotal"":16000},{""menuId"":40,""name"":""ROSTA"",""qty"":3,""price"":2000,""subtotal"":6000}],""total"":31000,""note"":""mi kuah kuahnya dikit""}","Pesanan kamu sudah kami catat:
+- 2x BAKSO = Rp2.000
+- 1x TEH TARIK = Rp7.000
+- 2x MI KUAH = Rp16.000
+- 3x ROSTA = Rp6.000
+Total: Rp31.000
+Catatan: mi kuah kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 02:21:33.310","2026-12-07 02:21:33.310","116"
+"69","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhgUM0E4RTAxNkYxOERDMUY5MjY1NjAA","mau pesan mi kuah sama rotbar keju","{""items"":[{""menuId"":79,""name"":""MI KUAH"",""qty"":1,""price"":8000,""subtotal"":8000},{""menuId"":115,""name"":""ROTBAR KEJU"",""qty"":1,""price"":14000,""subtotal"":14000}],""total"":22000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI KUAH = Rp8.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 02:42:31.360","2026-12-07 02:42:31.360","117"
+"70","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBRDk1RjM4RDQ1NUU4MzVBODYyAA==","min mi telor x2","{""items"":[{""menuId"":11,""name"":""MI TELOR"",""qty"":2,""price"":11000,""subtotal"":22000}],""total"":22000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x MI TELOR = Rp22.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 02:59:42.350","2026-12-07 02:59:42.350","119"
+"71","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhggMDgzMkY5MzkzMkFCNDE4RDU4OTZDNTQ1MDY5REE4NTQA","mi kuah telor x2 sama fanta 2 sama mie double telor x2, mi kuah telor jangan terlalu lembek","{""items"":[{""menuId"":30,""name"":""MI KUAH TELOR"",""qty"":2,""price"":11000,""subtotal"":22000},{""menuId"":56,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":24,""name"":""MI DOUBLE TELOR"",""qty"":2,""price"":17000,""subtotal"":34000}],""total"":70000,""note"":""mi kuah telor jangan terlalu lembek""}","Pesanan kamu sudah kami catat:
+- 2x MI KUAH TELOR = Rp22.000
+- 2x FANTA = Rp14.000
+- 2x MI DOUBLE TELOR = Rp34.000
+Total: Rp70.000
+Catatan: mi kuah telor jangan terlalu lembek
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 07:04:53.617","2026-12-07 07:04:53.617","121"
+"72","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0FERUY2REY1NTIwREUxRjM2MUIA","mau pesan 1 cola ya bang","{""items"":[{""menuId"":89,""name"":""COLA"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":7000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x COLA = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 07:41:29.525","2026-12-07 07:41:29.525","123"
+"73","1","628214156241","wamid.HBgMNjI4MjE0MTU2MjQxFQIAEhggNUMyRDdDOUE3M0MxMzQ0MzRFNThCNjZBMDMxOEQxNjIA","mau pesan tic tac, 1 chitato ya bang","{""items"":[{""menuId"":41,""name"":""TICTAC"",""qty"":1,""price"":2000,""subtotal"":2000},{""menuId"":1,""name"":""CHITATO"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":5000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TICTAC = Rp2.000
+- 1x CHITATO = Rp3.000
+Total: Rp5.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 07:51:30.725","2026-12-07 07:51:30.725","124"
+"74","2","6285332421569","wamid.HBgNNjI4NTMzMjQyMTU2ORUCABIYFDNBNEFCQUJERjNCREZENDgwRDY5AA==","3 rosta 🙏","{""items"":[{""menuId"":102,""name"":""ROSTA"",""qty"":3,""price"":2000,""subtotal"":6000}],""total"":6000,""note"":null}","Pesanan kamu sudah kami catat:
+- 3x ROSTA = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 08:23:20.915","2026-12-07 08:23:20.915","127"
+"75","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhggNzkyQzY1MkE4N0MxNEI3Mzc1ODY5Q0JEQjgxMTcwRDQA","pesan 2 kentang sama air es ya bang","{""items"":[{""menuId"":9,""name"":""KENTANG"",""qty"":2,""price"":12000,""subtotal"":24000},{""menuId"":7,""name"":""AIR ES"",""qty"":1,""price"":4000,""subtotal"":4000}],""total"":28000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x KENTANG = Rp24.000
+- 1x AIR ES = Rp4.000
+Total: Rp28.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 09:07:27.954","2026-12-07 09:07:27.954","129"
+"76","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEY4RjlEODUxMUZCNDZGQzZGNDRCMzI4QzlFNTVCN0IyAA==","pesan 3 sprite
+teh pucuk harum
+es batu 1
+chocolatos x3","{""items"":[{""menuId"":23,""name"":""SPRITE"",""qty"":3,""price"":7000,""subtotal"":21000},{""menuId"":6,""name"":""TEH PUCUK"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":5,""name"":""ES BATU"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":50,""name"":""CHOCOLATOS"",""qty"":3,""price"":1000,""subtotal"":3000}],""total"":32000,""note"":null}","Pesanan kamu sudah kami catat:
+- 3x SPRITE = Rp21.000
+- 1x TEH PUCUK = Rp5.000
+- 1x ES BATU = Rp3.000
+- 3x CHOCOLATOS = Rp3.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 09:16:29.642","2026-12-07 09:16:29.642","130"
+"77","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYIDFFMzlERTIwRkEzMzIxMUVDMzA1NjU1NTBGQUY5RDgyAA==","order teh tarik 1, bakso 1, happytos 1, teh tarik gula dikit makasih","{""items"":[{""menuId"":15,""name"":""TEH TARIK"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":62,""name"":""BAKSO"",""qty"":1,""price"":1000,""subtotal"":1000},{""menuId"":60,""name"":""HAPPYTOS"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":11000,""note"":""teh tarik gula dikit""}","Pesanan kamu sudah kami catat:
+- 1x TEH TARIK = Rp7.000
+- 1x BAKSO = Rp1.000
+- 1x HAPPYTOS = Rp3.000
+Total: Rp11.000
+Catatan: teh tarik gula dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 09:30:26.403","2026-12-07 09:30:26.403","132"
+"78","1","628535248750","wamid.HBgMNjI4NTM1MjQ4NzUwFQIAEhgUM0FBRDJERTkwM0YwMTAxNDU5MTYA","mau pesan extrajoss x2
+1 es susu
+nutrisari
+2 ahh
+nutrisari esnya dipisah","{""items"":[{""menuId"":19,""name"":""EXTRAJOSS"",""qty"":2,""price"":5000,""subtotal"":10000},{""menuId"":55,""name"":""ES SUSU"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":25,""name"":""NUTRISARI"",""qty"":1,""price"":5000,""subtotal"":5000},{""menuId"":34,""name"":""AHH"",""qty"":2,""price"":1000,""subtotal"":2000}],""total"":22000,""note"":""nutrisari esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x EXTRAJOSS = Rp10.000
+- 1x ES SUSU = Rp5.000
+- 1x NUTRISARI = Rp5.000
+- 2x AHH = Rp2.000
+Total: Rp22.000
+Catatan: nutrisari esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 09:34:30.731","2026-12-07 09:34:30.731","133"
+"79","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIDc0QzQzODZFQTg4RDQ3QTBFMzY4QUQzNTcxNEFBQUE2AA==","bang 3 es teh
+telor 1
+2 omlet
+kukubima 1
+kukubima es dikit 🙏","{""items"":[{""menuId"":45,""name"":""ES TEH"",""qty"":3,""price"":5000,""subtotal"":15000},{""menuId"":38,""name"":""TELOR"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":26,""name"":""OMLET"",""qty"":2,""price"":15000,""subtotal"":30000},{""menuId"":39,""name"":""KUKUBIMA"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":53000,""note"":""kukubima es dikit""}","Pesanan kamu sudah kami catat:
+- 3x ES TEH = Rp15.000
+- 1x TELOR = Rp3.000
+- 2x OMLET = Rp30.000
+- 1x KUKUBIMA = Rp5.000
+Total: Rp53.000
+Catatan: kukubima es dikit
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 10:08:07.776","2026-12-07 10:08:07.776","137"
+"80","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBNDk5NUQ3QjhFMzg0Q0MyQ0UwAA==","3 happytoss + snack 2000 ya bang","{""items"":[{""menuId"":60,""name"":""HAPPYTOS"",""qty"":3,""price"":3000,""subtotal"":9000},{""menuId"":3,""name"":""SNACK 2000"",""qty"":1,""price"":2000,""subtotal"":2000}],""total"":11000,""note"":null}","Pesanan kamu sudah kami catat:
+- 3x HAPPYTOS = Rp9.000
+- 1x SNACK 2000 = Rp2.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 10:27:02.142","2026-12-07 10:27:02.142","138"
+"81","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIDExMUFGNDYxOTJBNzY2OEE1RTg3MTlERDkzQTM3QTg4AA==","mau pesan 2 crunchy 🙏","{""items"":[{""menuId"":36,""name"":""GARUDA CRUNCHY"",""qty"":2,""price"":3000,""subtotal"":6000}],""total"":6000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x GARUDA CRUNCHY = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 10:45:35.020","2026-12-07 10:45:35.020","139"
+"82","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIDhGRDgxRTcwRDhFODgyRUY5MERCRjA0QUU2QkJDQjY1AA==","min joshua, joshua esnya dipisah ya","{""items"":[{""menuId"":74,""name"":""JOSHUA"",""qty"":1,""price"":8000,""subtotal"":8000}],""total"":8000,""note"":""joshua esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 1x JOSHUA = Rp8.000
+Total: Rp8.000
+Catatan: joshua esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:06:11.837","2026-12-07 11:06:11.837","141"
+"83","1","6281239067549","wamid.HBgNNjI4MTIzOTA2NzU0ORUCABIYIDdGOTQ2QTczMTcwMzU5QUFDNzAyQjQ5QzZCRUY5N0NGAA==","garuda pilus kecil 2, nutrisari 1 ya","{""items"":[{""menuId"":28,""name"":""GARUDA PILUS KECIL"",""qty"":2,""price"":1000,""subtotal"":2000},{""menuId"":25,""name"":""NUTRISARI"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":7000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x GARUDA PILUS KECIL = Rp2.000
+- 1x NUTRISARI = Rp5.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:19:37.603","2026-12-07 11:19:37.603","143"
+"84","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0E1QzNERTg1OUM1ODYxQ0Q1Q0YA","bang extrajoss 2 sama chicki twist 3 sama pilus kecil 3 sama teh pucuk 2, extrajoss esnya dipisah","{""items"":[{""menuId"":19,""name"":""EXTRAJOSS"",""qty"":2,""price"":5000,""subtotal"":10000},{""menuId"":49,""name"":""TWIST"",""qty"":3,""price"":3000,""subtotal"":9000},{""menuId"":28,""name"":""GARUDA PILUS KECIL"",""qty"":3,""price"":1000,""subtotal"":3000},{""menuId"":6,""name"":""TEH PUCUK"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":32000,""note"":""extrajoss esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x EXTRAJOSS = Rp10.000
+- 3x TWIST = Rp9.000
+- 3x GARUDA PILUS KECIL = Rp3.000
+- 2x TEH PUCUK = Rp10.000
+Total: Rp32.000
+Catatan: extrajoss esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:27:35.611","2026-12-07 11:27:35.611","144"
+"85","1","6281367992495","wamid.HBgNNjI4MTM2Nzk5MjQ5NRUCABIYFDNBMkM3QUMzOTFDQUREMEI1NjMxAA==","bang 2 fanta
+kopi x2
+kopi jangan terlalu manis","{""items"":[{""menuId"":56,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":46,""name"":""KOPI"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":24000,""note"":""kopi jangan terlalu manis""}","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+- 2x KOPI = Rp10.000
+Total: Rp24.000
+Catatan: kopi jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:37:38.999","2026-12-07 11:37:38.999","145"
+"86","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYIDRGRjIwQkQ2RUExQUNGQTgxREY3MDk5RkQ1QTk4N0M1AA==","TIC TIC, 3 MI TELOR, MI KUAH TELOR X2, 2 TEH PUCUK HARUM KAK","{""items"":[{""menuId"":42,""name"":""TICTIC"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":11,""name"":""MI TELOR"",""qty"":3,""price"":11000,""subtotal"":33000},{""menuId"":30,""name"":""MI KUAH TELOR"",""qty"":2,""price"":11000,""subtotal"":22000},{""menuId"":6,""name"":""TEH PUCUK"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":68000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TICTIC = Rp3.000
+- 3x MI TELOR = Rp33.000
+- 2x MI KUAH TELOR = Rp22.000
+- 2x TEH PUCUK = Rp10.000
+Total: Rp68.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:53:09.127","2026-12-07 11:53:09.127","146"
+"87","1","6285892494502","wamid.HBgNNjI4NTg5MjQ5NDUwMhUCABIYFDNBODhGNjYwMTNEQUM1ODY1OERCAA==","min teh pucuk x2 ya bang","{""items"":[{""menuId"":6,""name"":""TEH PUCUK"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TEH PUCUK = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:54:14.796","2026-12-07 11:54:14.796","148"
+"88","2","6285332421569","wamid.HBgNNjI4NTMzMjQyMTU2ORUCABIYIENFM0IxOUZBRDVBRjdBQUE0RUZBMjdGNTdCRUJFRjE3AA==","mau pesan marsu 2 sama 1 susu, marsu esnya dipisah 🙏","{""items"":[{""menuId"":95,""name"":""MARSU"",""qty"":2,""price"":8000,""subtotal"":16000},{""menuId"":119,""name"":""SUSU"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":21000,""note"":""marsu esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x MARSU = Rp16.000
+- 1x SUSU = Rp5.000
+Total: Rp21.000
+Catatan: marsu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 11:57:20.847","2026-12-07 11:57:20.847","149"
+"89","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYIERDODVGRTVBREVEM0Y0QTFDRDFEQUYyNDQyNjQ2NjkyAA==","tic tac x2 sama kentang","{""items"":[{""menuId"":41,""name"":""TICTAC"",""qty"":2,""price"":2000,""subtotal"":4000},{""menuId"":9,""name"":""KENTANG"",""qty"":1,""price"":12000,""subtotal"":12000}],""total"":16000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TICTAC = Rp4.000
+- 1x KENTANG = Rp12.000
+Total: Rp16.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 12:20:05.861","2026-12-07 12:20:05.861","151"
+"90","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhggQ0RFRkIwMTgwOUJGRDVDMDA1NDNDMzI2OERCNjkyNTkA","MI KUAH DOUBLE X2
+AQUA 3
+1 COLA MAKASIH","{""items"":[{""menuId"":44,""name"":""MI KUAH DOUBLE"",""qty"":2,""price"":14000,""subtotal"":28000},{""menuId"":10,""name"":""AQUA"",""qty"":3,""price"":5000,""subtotal"":15000},{""menuId"":27,""name"":""COLA"",""qty"":1,""price"":7000,""subtotal"":7000}],""total"":50000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x MI KUAH DOUBLE = Rp28.000
+- 3x AQUA = Rp15.000
+- 1x COLA = Rp7.000
+Total: Rp50.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 12:38:50.958","2026-12-07 12:38:50.958","152"
+"91","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhgUM0E2REM4M0M5ODlGRjc2MEY2QkIA","3 MILO, 2 FANTA, CHIKI TWIST, MILO PEDAS","{""items"":[{""menuId"":14,""name"":""MILO"",""qty"":3,""price"":7000,""subtotal"":21000},{""menuId"":56,""name"":""FANTA"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":49,""name"":""TWIST"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":38000,""note"":""milo pedas""}","Pesanan kamu sudah kami catat:
+- 3x MILO = Rp21.000
+- 2x FANTA = Rp14.000
+- 1x TWIST = Rp3.000
+Total: Rp38.000
+Catatan: milo pedas
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 12:47:15.943","2026-12-07 12:47:15.943","153"
+"92","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIEExMTcyMDBGNTNFMDc0RTI1NEE0RDQyNjc0NEJGRjFCAA==","kak beng drink sama mi double sama 1 joshua","{""items"":[{""menuId"":91,""name"":""DRINK BENG BENG"",""qty"":1,""price"":7000,""subtotal"":7000},{""menuId"":78,""name"":""MI DOUBLE"",""qty"":1,""price"":14000,""subtotal"":14000},{""menuId"":74,""name"":""JOSHUA"",""qty"":1,""price"":8000,""subtotal"":8000}],""total"":29000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x DRINK BENG BENG = Rp7.000
+- 1x MI DOUBLE = Rp14.000
+- 1x JOSHUA = Rp8.000
+Total: Rp29.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 13:03:55.477","2026-12-07 13:03:55.477","154"
+"93","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYIEMyN0RGQ0Q5RjYxQzc4QjQ2OTE3QzE4OEI3MDRDOTUxAA==","mi telor + tictic","{""items"":[{""menuId"":73,""name"":""MI TELOR"",""qty"":1,""price"":11000,""subtotal"":11000},{""menuId"":104,""name"":""TICTIC"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":14000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x MI TELOR = Rp11.000
+- 1x TICTIC = Rp3.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 13:16:42.494","2026-12-07 13:16:42.494","155"
+"94","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBRTEzRkVENjg4MkUwNzA5Nzc3AA==","ORDER ESBATU + 1 MI DOUBLE TELOR + 1 RICE BOWL, MI DOUBLE TELOR PEDAS 🙏","{""items"":[{""menuId"":67,""name"":""ES BATU"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":86,""name"":""MI DOUBLE TELOR"",""qty"":1,""price"":17000,""subtotal"":17000},{""menuId"":82,""name"":""RICE BOWL"",""qty"":1,""price"":15000,""subtotal"":15000}],""total"":35000,""note"":""mi double telor pedas""}","Pesanan kamu sudah kami catat:
+- 1x ES BATU = Rp3.000
+- 1x MI DOUBLE TELOR = Rp17.000
+- 1x RICE BOWL = Rp15.000
+Total: Rp35.000
+Catatan: mi double telor pedas
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 13:26:47.666","2026-12-07 13:26:47.666","156"
+"95","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYFDNBNjQ3N0Q0RjI3QjIyOUQ5QUFDAA==","PESAN 2 AQUA KAK","{""items"":[{""menuId"":72,""name"":""AQUA"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x AQUA = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 13:36:02.388","2026-12-07 13:36:02.388","157"
+"96","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYFDNBQjI3NDJCQzdDMkFBQkRGNEIwAA==","order telor x2 + teh hangat x2","{""items"":[{""menuId"":38,""name"":""TELOR"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":4,""name"":""TEH HANGAT"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":16000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 2x TEH HANGAT = Rp10.000
+Total: Rp16.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 13:42:25.886","2026-12-07 13:42:25.886","159"
+"97","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYIEM4REYzQkFFNDkxNzI0QTI4MzYzN0E2QTUxNjM4MjY2AA==","kak sprite x2, 1 pucuk","{""items"":[{""menuId"":85,""name"":""SPRITE"",""qty"":2,""price"":7000,""subtotal"":14000},{""menuId"":68,""name"":""TEH PUCUK"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":19000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x SPRITE = Rp14.000
+- 1x TEH PUCUK = Rp5.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 14:21:49.617","2026-12-07 14:21:49.617","161"
+"98","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYFDNBMjE3RTQ5Mjk1NTE2RDM3QzM1AA==","es batu 2 + telor 1 + 1 susu, es batu esnya dipisah ya bang","{""items"":[{""menuId"":67,""name"":""ES BATU"",""qty"":2,""price"":3000,""subtotal"":6000},{""menuId"":100,""name"":""TELOR"",""qty"":1,""price"":3000,""subtotal"":3000},{""menuId"":119,""name"":""SUSU"",""qty"":1,""price"":5000,""subtotal"":5000}],""total"":14000,""note"":""es batu esnya dipisah""}","Pesanan kamu sudah kami catat:
+- 2x ES BATU = Rp6.000
+- 1x TELOR = Rp3.000
+- 1x SUSU = Rp5.000
+Total: Rp14.000
+Catatan: es batu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 14:43:52.881","2026-12-07 14:43:52.881","162"
+"99","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhgUM0FFNEQzOEJGMDQ2Qjg0QUNGRTUA","kak tictic makasih","{""items"":[{""menuId"":42,""name"":""TICTIC"",""qty"":1,""price"":3000,""subtotal"":3000}],""total"":3000,""note"":null}","Pesanan kamu sudah kami catat:
+- 1x TICTIC = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 14:48:54.310","2026-12-07 14:48:54.310","163"
+"100","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYFDNBQUFERkNGMzY0NTk0N0ZCN0E3AA==","min floridina 2 ya bang","{""items"":[{""menuId"":22,""name"":""FLORIDINA"",""qty"":2,""price"":5000,""subtotal"":10000}],""total"":10000,""note"":null}","Pesanan kamu sudah kami catat:
+- 2x FLORIDINA = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.","OK","PENDING",,"2026-12-07 14:53:00.686","2026-12-07 14:53:00.686","164"

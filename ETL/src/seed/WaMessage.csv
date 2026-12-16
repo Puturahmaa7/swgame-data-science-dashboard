@@ -1,0 +1,643 @@
+"id","branchId","waNumber","waMessageId","text","intent","aiStatus","reply","resolvedAt","resolvedNote","createdAt","updatedAt"
+"1","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYIDMxOEU1MEJBOTUyNjgwOEM0RjNEQjc2NzEyQzcyNTVGAA==","sosis brp?","QUESTION","OK","SOSIS harganya Rp2.000 kak. Mau sekalian dipesan?",,,"2026-12-05 22:58:21.394","2026-12-05 22:58:22.488"
+"2","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYFDNBN0JEMDEwRDZGNzc2QTY2N0Y5AA==","pesan aqua 1, milo kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x AQUA = Rp5.000
+- 1x MILO = Rp7.000
+Total: Rp12.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-05 23:29:55.657","2026-12-05 23:29:56.931"
+"3","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYFDNBQzlBRjBEM0JDOUZENDYyNEI5AA==","rotbar keju berapa bang?","QUESTION","OK","ROTBAR KEJU harganya Rp14.000 kak. Mau sekalian dipesan?",,,"2026-12-06 00:03:56.098","2026-12-06 00:03:57.835"
+"4","1","628219567418","wamid.HBgMNjI4MjE5NTY3NDE4FQIAEhggOEFCODc4NkY1NTAzQzdFNDAyMjkwNjNFNTVCRTQwQzcA","mau pesan 2 mi kuah double telor + ahh 2 + bakso x2 + rotbar keju","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI KUAH DOUBLE TELOR = Rp34.000
+- 2x AHH = Rp2.000
+- 2x BAKSO = Rp2.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp52.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 00:13:58.903","2026-12-06 00:14:00.862"
+"5","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBRjk5Qjk2RjI2MjkxN0E3RUI0AA==","telor x2 + 3 air es + mi double kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 3x AIR ES = Rp12.000
+- 1x MI DOUBLE = Rp14.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 00:15:47.523","2026-12-06 00:15:50.731"
+"6","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYFDNBMkFFQUZDMUU3RDQ0OEMyMUUzAA==","ruangan PS5 ada yang kosong?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-06 00:19:14.836","2026-12-06 00:19:16.712"
+"7","1","628535248750","wamid.HBgMNjI4NTM1MjQ4NzUwFQIAEhggRkYxMDgwRUQ0ODUwNTJCN0FEN0U3ODcxQjAxMjMwRjMA","stik PS di VIP 2 ga nyambung bang","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.","2026-12-06 01:07:28.292","Stik sudah diganti kasir","2026-12-06 00:31:24.931","2026-12-06 01:07:28.292"
+"8","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhggMUU3NkVGQkRFMkI1RDNFNjgxQzQzN0MwRkUxRjA2RTEA","rotbar mix berapa bang?","QUESTION","OK","ROTBAR MIX harganya Rp16.000 kak. Mau sekalian dipesan?",,,"2026-12-06 00:43:58.962","2026-12-06 00:44:00.487"
+"9","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYIDg1RDdCMDQ1NjJFNTI5M0ExNEY2RUMwMkVDRkMzMjFGAA==","PESAN ES SUSU, TICTAC 1, NASI, EXTRAJOS 3 KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ES SUSU = Rp5.000
+- 1x TICTAC = Rp2.000
+- 1x NASI = Rp5.000
+- 3x EXTRAJOSS = Rp15.000
+Total: Rp27.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 00:55:12.986","2026-12-06 00:55:14.558"
+"10","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYFDNBRjI0OUY0RkUzQzU3NzFGOERFAA==","bang ada jus alpukat?","QUESTION","OK","Maaf kak, jus alpukat belum ada di menu kami.",,,"2026-12-06 00:55:50.260","2026-12-06 00:55:52.638"
+"11","2","628959324986","wamid.HBgMNjI4OTU5MzI0OTg2FQIAEhgUM0E5QjM5NTIxQUNDNjcyQTQxNTYA","mau pesan crunchy","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x GARUDA CRUNCHY = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 01:16:38.366","2026-12-06 01:16:41.032"
+"12","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYIEFGQkVFODQ1QUI0MTUwQzQwOEI5RjRBOUUxQTEwMEQ3AA==","1 momogi + white coffe 3, white coffee jangan terlalu manis ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MOMOGI = Rp1.000
+- 3x WHITE COFFEE = Rp24.000
+Total: Rp25.000
+Catatan: white coffee jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 01:27:37.222","2026-12-06 01:27:38.314"
+"13","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhggNEIxODVFNUIxMTk2MjBBNjQwMzA3NDU0Nzc1MzUyQUIA","KAK SUSU + MIX PLATER + TEH TARIK YA","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SUSU = Rp5.000
+- 1x MIX PLATER = Rp18.000
+- 1x TEH TARIK = Rp7.000
+Total: Rp30.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 01:51:58.374","2026-12-06 01:51:59.718"
+"14","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYIDUzNzBCMEYxQjdERTA3RTE3MkJEQzREMDU5MzEzM0YwAA==","mau pesan fanta 2 sama mie goreng 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+- 1x MIGOR = Rp8.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 01:57:01.096","2026-12-06 01:57:03.143"
+"15","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggMTY1MzA2NkYzRDlGNjVCNkE3OUE3NDRFMTBERjJERDUA","min bakso 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x BAKSO = Rp1.000
+Total: Rp1.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 02:11:14.589","2026-12-06 02:11:15.782"
+"16","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYFDNBRTQ0MzJFNzU3N0Y0QzU0MzE5AA==","assalamualaikum","OTHER","OK","Waalaikumsalam kak, ada yang bisa dibantu?",,,"2026-12-06 02:15:36.905","2026-12-06 02:15:37.811"
+"17","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhggRjA1MkU4MEJGNkJEMzYzRDREQThGQkE3MTAxQ0ExN0QA","order chiki ball 1, 1 ahh, mi kuah telor 2, mi kuah telor kuahnya dikit","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x CHIKI BALL = Rp3.000
+- 1x AHH = Rp1.000
+- 2x MI KUAH TELOR = Rp22.000
+Total: Rp26.000
+Catatan: mi kuah telor kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 02:49:26.420","2026-12-06 02:49:28.000"
+"18","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIEIwM0E5OTYzNjgzRjhEQjNERDVENkMzRDlEQkUyNzJGAA==","pesan 2 rotbar mix, rotbar mix dipotong kecil-kecil","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ROTBAR MIX = Rp32.000
+Total: Rp32.000
+Catatan: rotbar mix dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:27:07.044","2026-12-06 07:27:08.967"
+"19","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBQTEwNDQxODc1QUNGQkJDNTM1AA==","sprite 1 makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SPRITE = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:32:10.153","2026-12-06 07:32:11.846"
+"20","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIDMwNUE3RjAyNzVEMTYyNDQ2M0QzQ0REOTlBOUI2RkM2AA==","permisi bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 07:37:03.672","2026-12-06 07:37:05.181"
+"21","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhgUM0E1QzZBMkE4MUEyODY2NDk1MDcA","migor, floridina x2, migor pedas ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 2x FLORIDINA = Rp10.000
+Total: Rp18.000
+Catatan: migor pedas
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:40:29.667","2026-12-06 07:40:32.109"
+"22","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhgUM0EzQzY2QkI4MDYxM0Y5NDU2QjEA","MIN ROSTA, MI TELOR KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ROSTA = Rp2.000
+- 1x MI TELOR = Rp11.000
+Total: Rp13.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:41:39.518","2026-12-06 07:41:40.792"
+"23","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggQTE3QzEwQkU0MDdDNEU5MDlFMTg0NUM0RUY2N0VGNjYA","pesan rice bowl sama aqua sama tictac 3","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 1x AQUA = Rp5.000
+- 3x TICTAC = Rp6.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:42:16.829","2026-12-06 07:42:18.270"
+"24","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0FCQjE1RTI0MTJDN0MwNTU5QzQA","assalamualaikum","OTHER","OK","Waalaikumsalam kak, ada yang bisa dibantu?",,,"2026-12-06 07:44:13.472","2026-12-06 07:44:15.211"
+"25","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYFDNBOTBCMjFEN0Q5QURBOEMwQzc4AA==","1 cola + 1 kopi + 2 milo kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x COLA = Rp7.000
+- 1x KOPI = Rp5.000
+- 2x MILO = Rp14.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 07:44:38.572","2026-12-06 07:44:40.586"
+"26","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhggRjU2QjAwNzg5OTkxMDU2OTg2NThFQjE1MzQxMjg1OEQA","pesan pucuk, teh tarik x2","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TEH PUCUK = Rp5.000
+- 2x TEH TARIK = Rp14.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:13:24.101","2026-12-06 08:13:26.205"
+"27","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYIDgwMEFERENFRTYxQTREMUM3MzhGQTAyRTA5M0M5M0UyAA==","floridina 2, 1 mi double","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x FLORIDINA = Rp10.000
+- 1x MI DOUBLE = Rp14.000
+Total: Rp24.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:16:38.585","2026-12-06 08:16:41.481"
+"28","2","628951136605","wamid.HBgMNjI4OTUxMTM2NjA1FQIAEhggRDJGOTg5REE4NzNDNEIwNzU0OEY5RkU3OTJEMjkxRTcA","1 es teh, es teh es dikit ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ES TEH = Rp5.000
+Total: Rp5.000
+Catatan: es teh es dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:19:05.650","2026-12-06 08:19:08.100"
+"29","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhggNzE2NjM0QTgwRTNBRTAwNTE3QjUyRjQzMkM3Qzk2NzEA","1 beng beng ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x BENG BENG = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:21:10.671","2026-12-06 08:21:12.775"
+"30","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhggMUI5NTcwMTM2MTQxQ0Y1RTRCNkIwRkRFQkNCQTNFNEUA","2 tictac + 2 snack 2000 + mix plater x2, mix plater pedas","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TICTAC = Rp4.000
+- 2x SNACK 2000 = Rp4.000
+- 2x MIX PLATER = Rp36.000
+Total: Rp44.000
+Catatan: mix plater pedas
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:24:25.236","2026-12-06 08:24:27.486"
+"31","1","6281355812657","wamid.HBgNNjI4MTM1NTgxMjY1NxUCABIYIDQ1MUYwRkJBMTkzQkM0QzVEM0JFM0IyRkU3NEY1RDI4AA==","order rotbar coklat x2
+1 aquaa
+mi kuah telor
+rotbar coklat dipotong kecil-kecil","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ROTBAR COKLAT = Rp28.000
+- 1x AQUA = Rp5.000
+- 1x MI KUAH TELOR = Rp11.000
+Total: Rp44.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:30:50.062","2026-12-06 08:30:53.118"
+"32","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0FDMzQ2QTI5QzUwODU0OUM0NDMA","bakso sama 1 aires sama 1 rotbar keju","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x BAKSO = Rp1.000
+- 1x AIR ES = Rp4.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 08:45:57.408","2026-12-06 08:46:00.448"
+"33","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIDRDRTEzMjc1MzQwODk2Qzc4MEZFOTQwNjQ2MTc1MTYxAA==","min sprite 2, 1 cola, es susu 1, es susu esnya dipisah ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x SPRITE = Rp14.000
+- 1x COLA = Rp7.000
+- 1x ES SUSU = Rp5.000
+Total: Rp26.000
+Catatan: es susu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 09:26:52.507","2026-12-06 09:26:53.948"
+"34","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYFDNBQzAxMzExNDREQ0JDQTExNEYzAA==","kok lama ya bang, pesanan saya belum diproses?","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-06 09:49:59.740","2026-12-06 09:50:00.987"
+"35","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhgUM0E4NDZBMzAwRDZEMDE5RDQyM0EA","min sosis
+susu 1 ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 1x SUSU = Rp5.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 10:10:00.170","2026-12-06 10:10:03.086"
+"36","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYIEU2QkZGRkI4N0FCRENENzZFMUUyNzdBQzkxNjUyNTQ2AA==","bang rotbar coklat 3 sama fanta x2, rotbar coklat dipotong kecil-kecil","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x ROTBAR COKLAT = Rp42.000
+- 2x FANTA = Rp14.000
+Total: Rp56.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 10:22:10.966","2026-12-06 10:22:13.739"
+"37","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBRTgxMjNDNUExOEUzNTQ2NEYzAA==","order chitato x2, esbatu, teh","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x CHITATO = Rp6.000
+- 1x ES BATU = Rp3.000
+- 1x TEH HANGAT = Rp5.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 10:22:17.646","2026-12-06 10:22:19.488"
+"38","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBOUVERDdGNTdBMkUxMUY2RTdEAA==","siap makasih bang 🙏","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-06 10:28:10.586","2026-12-06 10:28:12.182"
+"39","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIEM4NjQ1Q0NDQkNDRDM0MjQ4RTIxRUM3NzFDQUE0RjJGAA==","order white coffe 2
+2 aqua
+mix plater 1
+white coffee gula dikit 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x WHITE COFFEE = Rp16.000
+- 2x AQUA = Rp10.000
+- 1x MIX PLATER = Rp18.000
+Total: Rp44.000
+Catatan: white coffee gula dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 10:33:09.717","2026-12-06 10:33:11.242"
+"40","2","628951136605","wamid.HBgMNjI4OTUxMTM2NjA1FQIAEhggQ0Y4RDE4MjNFQ0ZEQTlBREM0MTY1NTgyQ0QzOENDNzYA","bayarnya bisa transfer?","QUESTION","OK","Pembayaran bisa pakai cash atau QRIS kak.",,,"2026-12-06 10:36:03.976","2026-12-06 10:36:05.158"
+"41","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYFDNBNThFQkIxOTBCMzdBMTc5QTQ1AA==","min rotbar coklat 1, mie double telor x3, 1 floridina, rotbar coklat dipotong kecil-kecil 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ROTBAR COKLAT = Rp14.000
+- 3x MI DOUBLE TELOR = Rp51.000
+- 1x FLORIDINA = Rp5.000
+Total: Rp70.000
+Catatan: rotbar coklat dipotong kecil-kecil
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 11:10:46.276","2026-12-06 11:10:48.036"
+"42","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYFDNBQTYwQzczRjM0RDI2MkVERjg4AA==","ruangan PS5 ada yang kosong?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-06 11:17:02.894","2026-12-06 11:17:04.388"
+"43","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYFDNBODI2QTRFRThFMkU4REMzMzM2AA==","BANG ES BATU 1 SAMA 2 BENG DRINK SAMA GARUDA PILUS 1 KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ES BATU = Rp3.000
+- 2x DRINK BENG BENG = Rp14.000
+- 1x GARUDA PILUS = Rp2.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 11:20:35.461","2026-12-06 11:20:36.983"
+"44","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYFDNBMjk4MTQ4MDQxMEM3ODk3OTJEAA==","oke bang ditunggu","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-06 11:28:52.807","2026-12-06 11:28:55.229"
+"45","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhggQTE1OEFENkJFQUQ0QTE4MjIwQjZCMzQ4NTgwOUMzMTAA","min 2 mi kuah telor, mi kuah telor telor setengah matang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI KUAH TELOR = Rp22.000
+Total: Rp22.000
+Catatan: mi kuah telor telor setengah matang
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 11:42:42.474","2026-12-06 11:42:45.140"
+"46","1","6285892494502","wamid.HBgNNjI4NTg5MjQ5NDUwMhUCABIYIEYyOUMzOEJEN0RDM0U1NTdENzI1QTQxMkU4REQ0MDdFAA==","es tehnya kemarin kemanisan","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.","2026-12-06 12:24:47.690","Sudah disampaikan ke bagian dapur","2026-12-06 11:57:45.446","2026-12-06 12:24:47.690"
+"47","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYFDNBODI4MjUwMzNERTRBMjA5RkNBAA==","wifi lemot banget bang","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.","2026-12-06 12:19:58.564","Router sudah di-restart","2026-12-06 12:09:56.969","2026-12-06 12:19:58.564"
+"48","2","628520892902","wamid.HBgMNjI4NTIwODkyOTAyFQIAEhgUM0FGMUNGNTA3MTE3NUI5QkQ0OTIA","p","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 12:44:30.485","2026-12-06 12:44:32.703"
+"49","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYIDQ2RkIwQjNDRjRBQkVFOEVFQ0ZBOUU0RTcwMkM1MzI1AA==","min 2 fanta 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 12:45:51.847","2026-12-06 12:45:54.345"
+"50","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYFDNBRTk0RUNFRkRCMTFBNzRGNzhBAA==","👍","OTHER","OK",,,,"2026-12-06 12:51:15.209","2026-12-06 12:51:15.209"
+"51","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhgUM0FCOTVBODMwNEMyMzdBRERENTMA","permisi bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 12:51:21.883","2026-12-06 12:51:22.999"
+"52","2","628959324986","wamid.HBgMNjI4OTU5MzI0OTg2FQIAEhgUM0FERTIyOTdBNzc1RDU1NzJBNUIA","min beng drink 1","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x DRINK BENG BENG = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 12:55:04.433","2026-12-06 12:55:07.568"
+"53","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYIDcwRURDRkQ5Q0JGNTc2NzVENUEwMTU5NkI4QjExRkI3AA==","VIP masih kosong ga bang?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-06 12:57:51.765","2026-12-06 12:57:53.905"
+"54","2","628959324986","wamid.HBgMNjI4OTU5MzI0OTg2FQIAEhgUM0FDMzU3NzZBQjEwNjJCMzQ1REEA","👍","OTHER","OK",,,,"2026-12-06 12:58:01.286","2026-12-06 12:58:01.286"
+"55","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYFDNBRTM1NzhGNzQ3MDhGMjI4NTczAA==","garuda pilus 1 sama jetz sama sip 1 sama 1 rotbar coklat makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x GARUDA PILUS = Rp2.000
+- 1x JETZ = Rp3.000
+- 1x SIIP = Rp1.000
+- 1x ROTBAR COKLAT = Rp14.000
+Total: Rp20.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 13:21:41.235","2026-12-06 13:21:43.133"
+"56","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0E2MDMwRTU2Njg1QjA2NzA3QjQA","teh tarik
+1 nasi","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TEH TARIK = Rp7.000
+- 1x NASI = Rp5.000
+Total: Rp12.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 13:36:57.797","2026-12-06 13:36:58.948"
+"57","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBOUVDMjVBRkUxRTA3NTI2MjRCAA==","bang 2 esbatu, garuda crunchy x3","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ES BATU = Rp6.000
+- 3x GARUDA CRUNCHY = Rp9.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 14:23:04.292","2026-12-06 14:23:06.297"
+"58","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0FBNjIyNDIxN0IzRDlGMkE2NzYA","sosis 1 sama 2 kentang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 2x KENTANG = Rp24.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 14:54:58.853","2026-12-06 14:55:01.670"
+"59","1","6285892494502","wamid.HBgNNjI4NTg5MjQ5NDUwMhUCABIYFDNBNDI3MEFGMjY0RDM1NzAzNTg4AA==","masih buka bang?","QUESTION","OK","Kami buka setiap hari jam 07.00 sampai 03.00 kak.",,,"2026-12-06 14:59:03.100","2026-12-06 14:59:05.026"
+"60","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYFDNBREJBNUVENjVBRjIwODQxRjI2AA==","ada pop mie ga bang?","QUESTION","OK","Maaf kak, pop mie belum ada di menu kami.",,,"2026-12-06 15:08:44.232","2026-12-06 15:08:46.755"
+"61","1","6281239067549","wamid.HBgNNjI4MTIzOTA2NzU0ORUCABIYIDNDMDk4Rjc3MjY3NkEyQzUwMUE0MUM3RERCMTE1QTJCAA==","1 JETZ + 1 MI KUAH DOUBLE YA BANG","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x JETZ = Rp3.000
+- 1x MI KUAH DOUBLE = Rp14.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 15:34:08.654","2026-12-06 15:34:11.293"
+"62","1","6281355812657","wamid.HBgNNjI4MTM1NTgxMjY1NxUCABIYFDNBQUZGRTI5MEY3QkU4NDAyNTREAA==","min teh hangat x2","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TEH HANGAT = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 15:51:15.678","2026-12-06 15:51:16.923"
+"63","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhgUM0FCMzY3M0NGRDEwMEQzQ0YzOTYA","permisi bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 16:08:05.240","2026-12-06 16:08:07.046"
+"64","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYIDQwMTdGOTAyQkE0MDlFQzJFQkI5ODdDNzMwMEM2ODdDAA==","harga drink beng beng berapa kak","QUESTION","OK","DRINK BENG BENG harganya Rp7.000 kak. Mau sekalian dipesan?",,,"2026-12-06 16:09:10.020","2026-12-06 16:09:11.795"
+"65","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYFDNBOUY2NzgyNUJDMUVEM0E0RUZEAA==","kemarin mi gorengnya keasinan bang","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.","2026-12-06 16:37:46.764","Sudah disampaikan ke bagian dapur","2026-12-06 16:17:45.098","2026-12-06 16:37:46.764"
+"66","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYIDJFMTFGNkE3NjAzNDAwRTRBRTkzNUMyRUMxQzdEM0VEAA==","1 snack 2000
+2 mi goreng","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SNACK 2000 = Rp2.000
+- 2x MIGOR = Rp16.000
+Total: Rp18.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 16:31:07.897","2026-12-06 16:31:10.319"
+"67","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhggNjUzQ0UwQTUxNkZGMTBGREY5QTdDMThCMDIyMkE0QzAA","order omlet ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x OMLET = Rp15.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 16:33:17.623","2026-12-06 16:33:19.654"
+"68","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIDFCNUY0OTMzMEMzREZFRjJCNjlFNzczOTEyQjI3REY2AA==","mi kuah 3 + siip 2 ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x MI KUAH = Rp24.000
+- 2x SIIP = Rp2.000
+Total: Rp26.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 16:47:44.804","2026-12-06 16:47:47.006"
+"69","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIEFFNjFFOTNENjhCMjQ3MDEwMTI4Q0MxQTBBMkFBMUU2AA==","ok","OTHER","OK",,,,"2026-12-06 16:55:09.821","2026-12-06 16:55:09.821"
+"70","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYIEU3QjUyQTc0NDU4NjA5NkM5NzFFNEZFRjEwODEyNDlDAA==","pesanan saya tadi gimana bang? belum ada konfirmasi","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-06 17:07:36.248","2026-12-06 17:07:37.227"
+"71","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIDkxQzEyNTEzOEYwMEY1RDM4NUEwREQyOUFDQkJEQkUyAA==","permisi bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 17:12:06.350","2026-12-06 17:12:08.396"
+"72","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhggQjk2RTNENTY4QzQwMkQ1Qzg5QjI1MzFERUI1MTBFQzkA","kak sosis
+mi kuah double telor x2
+chitato 3 kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SOSIS = Rp2.000
+- 2x MI KUAH DOUBLE TELOR = Rp34.000
+- 3x CHITATO = Rp9.000
+Total: Rp45.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 17:56:27.349","2026-12-06 17:56:28.610"
+"73","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhgUM0EzQUY2NTY5OENDQzE4OUZDMzQA","kok lama ya bang, pesanan saya belum diproses?","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-06 18:29:04.406","2026-12-06 18:29:06.556"
+"74","1","628219567418","wamid.HBgMNjI4MjE5NTY3NDE4FQIAEhgUM0EwRTFBOTg1MDk1MjkyNkNFNDAA","ada pop mie ga bang?","QUESTION","OK","Maaf kak, pop mie belum ada di menu kami.",,,"2026-12-06 18:38:21.316","2026-12-06 18:38:22.718"
+"75","1","6287831647446","wamid.HBgNNjI4NzgzMTY0NzQ0NhUCABIYIENDMzU4Q0I1MUM1NTcyQkIyNjEwQTEwRDc3RUY4ODFEAA==","ruangan PS5 ada yang kosong?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-06 18:41:22.396","2026-12-06 18:41:24.256"
+"76","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEQwN0FEQkIxNTY2NTgwNDMxNEExM0I0N0MzMjlFOEFGAA==","MIN MI KUAH DOUBLE","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI KUAH DOUBLE = Rp14.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 18:56:53.231","2026-12-06 18:56:56.428"
+"77","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYFDNBMkEwQ0FBOUJCRjk4NTNFNTAwAA==","siap makasih bang 🙏","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-06 19:00:13.475","2026-12-06 19:00:15.664"
+"78","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYIDAyRDFDQ0RBQjM5MzFDNEUyM0Y0MEQ3OEExRDdDMDlDAA==","p","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 19:28:16.959","2026-12-06 19:28:18.515"
+"79","1","628219567418","wamid.HBgMNjI4MjE5NTY3NDE4FQIAEhgUM0FFMDFDRTg3QzI1MzRDQkE5MzYA","kak 1 mi kuah double sama chitato","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI KUAH DOUBLE = Rp14.000
+- 1x CHITATO = Rp3.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 20:05:13.863","2026-12-06 20:05:16.054"
+"80","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBOUI0NEZBRjlERjY3RjBCMTI2AA==","kak susu x2, susu gula dikit makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x SUSU = Rp10.000
+Total: Rp10.000
+Catatan: susu gula dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 20:08:57.084","2026-12-06 20:08:59.884"
+"81","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYIDg2RjA0MUI5OUZFMzJFNUJGNjU2NTQxQzE5NTI1REZCAA==","bang ahh x2, 1 white coffe, white coffee jangan terlalu manis","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x AHH = Rp2.000
+- 1x WHITE COFFEE = Rp8.000
+Total: Rp10.000
+Catatan: white coffee jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 20:46:07.648","2026-12-06 20:46:08.877"
+"82","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYFDNBOUZDRDQzNzQzOUU4NENERkE2AA==","kak 2 rosta kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ROSTA = Rp4.000
+Total: Rp4.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 21:30:15.684","2026-12-06 21:30:16.872"
+"83","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhggQkVCRURCMjA4RTcxMEM2Q0JCMjg1QzIxNkI2MThGMEMA","halo bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-06 21:30:27.463","2026-12-06 21:30:28.318"
+"84","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhgUM0FGMDE0QUE4QzAwODJDMkY0MjQA","mi double telor ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI DOUBLE TELOR = Rp17.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 21:37:13.372","2026-12-06 21:37:14.494"
+"85","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBNTU4QUI4QjJGRTc3NzIxMDVEAA==","bang marsu","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MARSU = Rp8.000
+Total: Rp8.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 21:49:00.990","2026-12-06 21:49:02.023"
+"86","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIDAwQTNEMDFCQUJFRTNBOUU5NzNBODY3RDZCRUE0NjIyAA==","oke makasih","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-06 21:50:38.566","2026-12-06 21:50:39.457"
+"87","1","6287884280189","wamid.HBgNNjI4Nzg4NDI4MDE4ORUCABIYFDNBRkI1RjdDRkQ5RUMyMjk5ODZDAA==","pesan mie kuah + 1 cocolatos + white cofe x2 kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI KUAH = Rp8.000
+- 1x CHOCOLATOS = Rp1.000
+- 2x WHITE COFFEE = Rp16.000
+Total: Rp25.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 21:55:24.031","2026-12-06 21:55:25.357"
+"88","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBM0EzREQyNTMyMEM3QzEzNUJCAA==","kak omlet 1, 2 tictic, omlet setengah matang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x OMLET = Rp15.000
+- 2x TICTIC = Rp6.000
+Total: Rp21.000
+Catatan: omlet setengah matang
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 22:09:56.199","2026-12-06 22:09:58.963"
+"89","1","6287884280189","wamid.HBgNNjI4Nzg4NDI4MDE4ORUCABIYIDIyRUFCRDcxRDAzMTAzNDU1NjVENzQ3MDQwMDczNjcxAA==","min udah 30 menit pesanan belum ada kabar","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-06 22:17:55.350","2026-12-06 22:17:57.338"
+"90","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYFDNBRkIyMEVFODJERkQ5RUIyRDA0AA==","min mi goreng + mi double telor","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 1x MI DOUBLE TELOR = Rp17.000
+Total: Rp25.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 22:42:01.050","2026-12-06 22:42:02.563"
+"91","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBMDRCMjlEMzhFRDQzQURCM0VDAA==","pesan 2 mie kuah, 1 goodtime, mi kuah kuahnya dikit","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI KUAH = Rp16.000
+- 1x GOOD TIME = Rp3.000
+Total: Rp19.000
+Catatan: mi kuah kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 22:50:44.606","2026-12-06 22:50:46.095"
+"92","2","628536094968","wamid.HBgMNjI4NTM2MDk0OTY4FQIAEhgUM0FEQzk1NTRGRUNDRDlCNTMwRDkA","kak rosta, cola kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ROSTA = Rp2.000
+- 1x COLA = Rp7.000
+Total: Rp9.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 23:00:57.929","2026-12-06 23:01:00.058"
+"93","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYFDNBNjdDNDgwMTc0NTRGQzE2QkFFAA==","pesan kukubima 1 sama floridina, kukubima esnya dipisah","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x KUKUBIMA = Rp5.000
+- 1x FLORIDINA = Rp5.000
+Total: Rp10.000
+Catatan: kukubima esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 23:05:36.710","2026-12-06 23:05:38.944"
+"94","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYFDNBQUIzMTc3OUZCMzZCRkMxRTMwAA==","siap makasih bang 🙏","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-06 23:14:07.592","2026-12-06 23:14:08.673"
+"95","1","628535248750","wamid.HBgMNjI4NTM1MjQ4NzUwFQIAEhggQTNFNUNGQjdFN0Y1QTRBMzNCQTU4RkZDQ0ZDNjZDREQA","min tictac 1
+omlet 2 ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TICTAC = Rp2.000
+- 2x OMLET = Rp30.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-06 23:23:24.583","2026-12-06 23:23:27.497"
+"96","1","6285892494502","wamid.HBgNNjI4NTg5MjQ5NDUwMhUCABIYFDNBNEMxODU4QUNGQUFENkE3QjJFAA==","jam berapa tutup bang?","QUESTION","OK","Kami buka setiap hari jam 07.00 sampai 03.00 kak.",,,"2026-12-06 23:59:17.379","2026-12-06 23:59:19.867"
+"97","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEZBRjg1NTk2NEM5Mzg1RThDNUUzQzI2ODMyMEI5NTIyAA==","ORDER CHIKY BALL SAMA PILUS KECIL 2 SAMA 1 GARUDA PILUS SAMA AIR ES 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x CHIKI BALL = Rp3.000
+- 2x GARUDA PILUS KECIL = Rp2.000
+- 1x GARUDA PILUS = Rp2.000
+- 1x AIR ES = Rp4.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 00:02:29.939","2026-12-07 00:02:32.125"
+"98","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYIDYwM0VEMjcwN0M3REVDNkMyQUVERENBRjIwNzQ3MDlFAA==","chiky twist berapa bang?","QUESTION","OK","TWIST harganya Rp3.000 kak. Mau sekalian dipesan?",,,"2026-12-07 00:19:35.494","2026-12-07 00:19:36.555"
+"99","2","628951136605","wamid.HBgMNjI4OTUxMTM2NjA1FQIAEhgUM0E5MUM2QTBERkYxRjE1MjgyQ0YA","min 1 migor + twist","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MIGOR = Rp8.000
+- 1x TWIST = Rp3.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 00:29:11.714","2026-12-07 00:29:14.384"
+"100","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYIDNGRkYyQzVEQjIwRTY1MkFEMTc1MjFFRTU5NTc5M0JGAA==","bang ada pop mie?","QUESTION","OK","Maaf kak, pop mie belum ada di menu kami.",,,"2026-12-07 00:39:13.482","2026-12-07 00:39:16.010"
+"101","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBMjVCRTM3RERGMDFCQTYwNTQ4AA==","2 telor","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 00:50:28.649","2026-12-07 00:50:31.324"
+"102","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhgUM0E4QzI1QTVCQ0FCQkE1NkRFMzYA","min es teh x2 makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ES TEH = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 00:54:07.096","2026-12-07 00:54:09.773"
+"103","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYFDNBQ0UxRjdDNkMyNzA1QUJGNUI0AA==","pesan sip
+goodday x2 kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x SIIP = Rp1.000
+- 2x GOODDAY = Rp14.000
+Total: Rp15.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:08:26.064","2026-12-07 01:08:27.913"
+"104","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhggRTFGQUIzN0NGNDk4MUQxMTgxQUM4NzZFODFENUUzNkUA","ruangan REG 3 berisik banget","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.",,,"2026-12-07 01:08:32.057","2026-12-07 01:08:33.901"
+"105","2","6287887205491","wamid.HBgNNjI4Nzg4NzIwNTQ5MRUCABIYFDNBRTJCQjNGM0RCMjI5MjA2NzNBAA==","KAK GOOD TIME 2 + ES 3, ES BATU ESNYA DIPISAH KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x GOOD TIME = Rp6.000
+- 3x ES BATU = Rp9.000
+Total: Rp15.000
+Catatan: es batu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:12:23.424","2026-12-07 01:12:26.148"
+"106","1","6287875261848","wamid.HBgNNjI4Nzg3NTI2MTg0OBUCABIYFDNBNzI1MUNFMkRGODM1MURGMDQzAA==","2 rotbar coklat ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ROTBAR COKLAT = Rp28.000
+Total: Rp28.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:20:38.658","2026-12-07 01:20:41.469"
+"107","2","628536135091","wamid.HBgMNjI4NTM2MTM1MDkxFQIAEhggNkU0NTk3NDNEQzA2QzFDRDFENzkxNTA5NkY4NEQ4NEUA","order rice bowl 1
+momogi x2
+1 susu
+2 kukubima makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 2x MOMOGI = Rp2.000
+- 1x SUSU = Rp5.000
+- 2x KUKUBIMA = Rp10.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:27:51.211","2026-12-07 01:27:52.833"
+"108","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBRTYxRThDQ0VBMzY1OTVCOEU0AA==","mau pesan 2 telor
+omlet 1","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 1x OMLET = Rp15.000
+Total: Rp21.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:33:07.321","2026-12-07 01:33:10.226"
+"109","2","628520892902","wamid.HBgMNjI4NTIwODkyOTAyFQIAEhggRENGQkM3OTMyNEE5NUFFODk2NENGNjdDQUIyNDM5MkMA","gula brp?","QUESTION","OK","GULA harganya Rp1.000 kak. Mau sekalian dipesan?",,,"2026-12-07 01:38:20.102","2026-12-07 01:38:21.912"
+"110","1","628214156241","wamid.HBgMNjI4MjE0MTU2MjQxFQIAEhgUM0FGREVCQUMyRjQxMjU0N0I4NTAA","kembalian kemarin kurang 2rb bang","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.",,,"2026-12-07 01:39:31.148","2026-12-07 01:39:32.710"
+"111","1","628214156241","wamid.HBgMNjI4MjE0MTU2MjQxFQIAEhgUM0ExQTM1NEZCNzZBQURBMjExQzIA","lobby masih ada tempat ga kak?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-07 01:54:58.128","2026-12-07 01:55:00.486"
+"112","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBMTk1NkU4MzNGMzdBRkZDRkZDAA==","pesan rice bowl, momogi 2","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x RICE BOWL = Rp15.000
+- 2x MOMOGI = Rp2.000
+Total: Rp17.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 01:55:38.999","2026-12-07 01:55:41.119"
+"113","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYFDNBMjRCRjA0MkI2MjI2ODM2N0NCAA==","bayarnya bisa transfer?","QUESTION","OK","Pembayaran bisa pakai cash atau QRIS kak.",,,"2026-12-07 01:57:16.868","2026-12-07 01:57:18.159"
+"114","2","6282125831149","wamid.HBgNNjI4MjEyNTgzMTE0ORUCABIYFDNBNjFENEZCQ0IxMUZFQkIxQ0QyAA==","AC di ruang VVIP kurang dingin","COMPLAINT","OK","Mohon maaf atas ketidaknyamanannya kak, keluhan sudah kami teruskan ke kasir untuk ditindaklanjuti.","2026-12-07 02:37:18.962","AC sudah dicek, suhu diturunkan","2026-12-07 02:15:16.501","2026-12-07 02:37:18.962"
+"115","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBODE0NjM5NkFFNTVCREJGNzk2AA==","kok lama ya bang, pesanan saya belum diproses?","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-07 02:19:26.001","2026-12-07 02:19:26.988"
+"116","1","6287875261848","wamid.HBgNNjI4Nzg3NTI2MTg0OBUCABIYIDI4NDg1MDNBNTFDRkI3M0M2ODEyMDM5QTQ0MUI0M0MxAA==","bakso x2, teh tarik 1, 2 mi kuah, rosta x3, mi kuah kuahnya dikit kak","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x BAKSO = Rp2.000
+- 1x TEH TARIK = Rp7.000
+- 2x MI KUAH = Rp16.000
+- 3x ROSTA = Rp6.000
+Total: Rp31.000
+Catatan: mi kuah kuahnya dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 02:21:30.236","2026-12-07 02:21:33.340"
+"117","2","628229864786","wamid.HBgMNjI4MjI5ODY0Nzg2FQIAEhgUM0E4RTAxNkYxOERDMUY5MjY1NjAA","mau pesan mi kuah sama rotbar keju","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI KUAH = Rp8.000
+- 1x ROTBAR KEJU = Rp14.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 02:42:29.940","2026-12-07 02:42:31.378"
+"118","1","6287875261848","wamid.HBgNNjI4Nzg3NTI2MTg0OBUCABIYIEM0OTBBQzVGMUFBNTg5RjczMUVBNDIyNUNBQ0IzRjU0AA==","bang pesanan saya dari tadi belum dikonfirmasi","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-07 02:53:00.531","2026-12-07 02:53:02.894"
+"119","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYFDNBRDk1RjM4RDQ1NUU4MzVBODYyAA==","min mi telor x2","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI TELOR = Rp22.000
+Total: Rp22.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 02:59:40.680","2026-12-07 02:59:42.388"
+"120","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0E4NTAwMjU1NzRERjczNjVENEIA","halo bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-07 02:59:53.719","2026-12-07 02:59:54.858"
+"121","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhggMDgzMkY5MzkzMkFCNDE4RDU4OTZDNTQ1MDY5REE4NTQA","mi kuah telor x2 sama fanta 2 sama mie double telor x2, mi kuah telor jangan terlalu lembek","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI KUAH TELOR = Rp22.000
+- 2x FANTA = Rp14.000
+- 2x MI DOUBLE TELOR = Rp34.000
+Total: Rp70.000
+Catatan: mi kuah telor jangan terlalu lembek
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 07:04:51.291","2026-12-07 07:04:53.636"
+"122","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhggMzc5QkFCRTJDMERFREFBNDAxNTQ0ODBEQjIyQTVCMjAA","oke bang ditunggu","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-07 07:09:50.167","2026-12-07 07:09:51.648"
+"123","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0FERUY2REY1NTIwREUxRjM2MUIA","mau pesan 1 cola ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x COLA = Rp7.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 07:41:28.263","2026-12-07 07:41:29.549"
+"124","1","628214156241","wamid.HBgMNjI4MjE0MTU2MjQxFQIAEhggNUMyRDdDOUE3M0MxMzQ0MzRFNThCNjZBMDMxOEQxNjIA","mau pesan tic tac, 1 chitato ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TICTAC = Rp2.000
+- 1x CHITATO = Rp3.000
+Total: Rp5.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 07:51:28.836","2026-12-07 07:51:30.752"
+"125","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBQTNEQTAxMjg2RkJBNzlEOEJCAA==","halo bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-07 08:10:35.342","2026-12-07 08:10:36.979"
+"126","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhggNTk1RDkwRjc1MjAzMjc3NDlFQjJGOTAwRTI2RkVDOUIA","min udah 30 menit pesanan belum ada kabar","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-07 08:16:57.284","2026-12-07 08:16:58.368"
+"127","2","6285332421569","wamid.HBgNNjI4NTMzMjQyMTU2ORUCABIYFDNBNEFCQUJERjNCREZENDgwRDY5AA==","3 rosta 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x ROSTA = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 08:23:19.340","2026-12-07 08:23:20.947"
+"128","2","628958569526","wamid.HBgMNjI4OTU4NTY5NTI2FQIAEhgUM0ExNzA0NUY1RjNBMThCQzVFRUIA","p","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-07 08:32:00.474","2026-12-07 08:32:02.150"
+"129","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhggNzkyQzY1MkE4N0MxNEI3Mzc1ODY5Q0JEQjgxMTcwRDQA","pesan 2 kentang sama air es ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x KENTANG = Rp24.000
+- 1x AIR ES = Rp4.000
+Total: Rp28.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 09:07:26.446","2026-12-07 09:07:27.968"
+"130","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYIEY4RjlEODUxMUZCNDZGQzZGNDRCMzI4QzlFNTVCN0IyAA==","pesan 3 sprite
+teh pucuk harum
+es batu 1
+chocolatos x3","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x SPRITE = Rp21.000
+- 1x TEH PUCUK = Rp5.000
+- 1x ES BATU = Rp3.000
+- 3x CHOCOLATOS = Rp3.000
+Total: Rp32.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 09:16:28.049","2026-12-07 09:16:29.657"
+"131","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhggNzUxNDM0RTI5M0E5OUZFRDQ3OUEzNUQzREQ4RjM1MTMA","ada pop mie ga bang?","QUESTION","OK","Maaf kak, pop mie belum ada di menu kami.",,,"2026-12-07 09:20:41.811","2026-12-07 09:20:44.342"
+"132","1","6287866135794","wamid.HBgNNjI4Nzg2NjEzNTc5NBUCABIYIDFFMzlERTIwRkEzMzIxMUVDMzA1NjU1NTBGQUY5RDgyAA==","order teh tarik 1, bakso 1, happytos 1, teh tarik gula dikit makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TEH TARIK = Rp7.000
+- 1x BAKSO = Rp1.000
+- 1x HAPPYTOS = Rp3.000
+Total: Rp11.000
+Catatan: teh tarik gula dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 09:30:23.783","2026-12-07 09:30:26.429"
+"133","1","628535248750","wamid.HBgMNjI4NTM1MjQ4NzUwFQIAEhgUM0FBRDJERTkwM0YwMTAxNDU5MTYA","mau pesan extrajoss x2
+1 es susu
+nutrisari
+2 ahh
+nutrisari esnya dipisah","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x EXTRAJOSS = Rp10.000
+- 1x ES SUSU = Rp5.000
+- 1x NUTRISARI = Rp5.000
+- 2x AHH = Rp2.000
+Total: Rp22.000
+Catatan: nutrisari esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 09:34:28.585","2026-12-07 09:34:30.762"
+"134","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYFDNBRDlDNDFBNjQ5N0I1REE0MzBBAA==","jus alpukat ada kak?","QUESTION","OK","Maaf kak, jus alpukat belum ada di menu kami.",,,"2026-12-07 09:34:46.462","2026-12-07 09:34:48.699"
+"135","1","6285822998950","wamid.HBgNNjI4NTgyMjk5ODk1MBUCABIYFDNBQTRCQjUyOTdGNjdBQzQwQkFEAA==","kok lama ya bang, pesanan saya belum diproses?","COMPLAINT","OK","Mohon maaf atas keterlambatannya kak, sudah kami teruskan ke kasir supaya pesanannya segera diproses.",,,"2026-12-07 09:43:16.541","2026-12-07 09:43:17.528"
+"136","1","6285399046494","wamid.HBgNNjI4NTM5OTA0NjQ5NBUCABIYFDNBMUUyRjdGNzBGMDBCRTU0NkQwAA==","harga telor berapa kak","QUESTION","OK","TELOR harganya Rp3.000 kak. Mau sekalian dipesan?",,,"2026-12-07 10:01:40.405","2026-12-07 10:01:41.633"
+"137","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYIDc0QzQzODZFQTg4RDQ3QTBFMzY4QUQzNTcxNEFBQUE2AA==","bang 3 es teh
+telor 1
+2 omlet
+kukubima 1
+kukubima es dikit 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x ES TEH = Rp15.000
+- 1x TELOR = Rp3.000
+- 2x OMLET = Rp30.000
+- 1x KUKUBIMA = Rp5.000
+Total: Rp53.000
+Catatan: kukubima es dikit
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 10:08:04.755","2026-12-07 10:08:07.812"
+"138","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBNDk5NUQ3QjhFMzg0Q0MyQ0UwAA==","3 happytoss + snack 2000 ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x HAPPYTOS = Rp9.000
+- 1x SNACK 2000 = Rp2.000
+Total: Rp11.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 10:27:00.639","2026-12-07 10:27:02.163"
+"139","1","6282153183930","wamid.HBgNNjI4MjE1MzE4MzkzMBUCABIYIDExMUFGNDYxOTJBNzY2OEE1RTg3MTlERDkzQTM3QTg4AA==","mau pesan 2 crunchy 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x GARUDA CRUNCHY = Rp6.000
+Total: Rp6.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 10:45:32.936","2026-12-07 10:45:35.039"
+"140","2","6285816189887","wamid.HBgNNjI4NTgxNjE4OTg4NxUCABIYFDNBQTk4Mzg2OUI2NURBNkQxODRCAA==","bang","OTHER","OK","Halo kak, ada yang bisa dibantu? Kirim saja pesanannya di sini ya.",,,"2026-12-07 10:45:37.979","2026-12-07 10:45:39.556"
+"141","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIDhGRDgxRTcwRDhFODgyRUY5MERCRjA0QUU2QkJDQjY1AA==","min joshua, joshua esnya dipisah ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x JOSHUA = Rp8.000
+Total: Rp8.000
+Catatan: joshua esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:06:10.398","2026-12-07 11:06:11.849"
+"142","2","628520598346","wamid.HBgMNjI4NTIwNTk4MzQ2FQIAEhgUM0EwMDkxMjVGNzhBMjBFQ0VEQzIA","VIP masih kosong ga bang?","QUESTION","OK","Untuk ketersediaan ruangan, kasir akan membalas langsung ya kak.",,,"2026-12-07 11:16:19.890","2026-12-07 11:16:21.590"
+"143","1","6281239067549","wamid.HBgNNjI4MTIzOTA2NzU0ORUCABIYIDdGOTQ2QTczMTcwMzU5QUFDNzAyQjQ5QzZCRUY5N0NGAA==","garuda pilus kecil 2, nutrisari 1 ya","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x GARUDA PILUS KECIL = Rp2.000
+- 1x NUTRISARI = Rp5.000
+Total: Rp7.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:19:36.179","2026-12-07 11:19:37.623"
+"144","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhgUM0E1QzNERTg1OUM1ODYxQ0Q1Q0YA","bang extrajoss 2 sama chicki twist 3 sama pilus kecil 3 sama teh pucuk 2, extrajoss esnya dipisah","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x EXTRAJOSS = Rp10.000
+- 3x TWIST = Rp9.000
+- 3x GARUDA PILUS KECIL = Rp3.000
+- 2x TEH PUCUK = Rp10.000
+Total: Rp32.000
+Catatan: extrajoss esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:27:33.416","2026-12-07 11:27:35.616"
+"145","1","6281367992495","wamid.HBgNNjI4MTM2Nzk5MjQ5NRUCABIYFDNBMkM3QUMzOTFDQUREMEI1NjMxAA==","bang 2 fanta
+kopi x2
+kopi jangan terlalu manis","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x FANTA = Rp14.000
+- 2x KOPI = Rp10.000
+Total: Rp24.000
+Catatan: kopi jangan terlalu manis
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:37:37.894","2026-12-07 11:37:39.004"
+"146","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYIDRGRjIwQkQ2RUExQUNGQTgxREY3MDk5RkQ1QTk4N0M1AA==","TIC TIC, 3 MI TELOR, MI KUAH TELOR X2, 2 TEH PUCUK HARUM KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TICTIC = Rp3.000
+- 3x MI TELOR = Rp33.000
+- 2x MI KUAH TELOR = Rp22.000
+- 2x TEH PUCUK = Rp10.000
+Total: Rp68.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:53:07.127","2026-12-07 11:53:09.140"
+"147","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBNjQyMENEODM3M0MzRkI4QjRGAA==","bayarnya bisa transfer?","QUESTION","OK","Pembayaran bisa pakai cash atau QRIS kak.",,,"2026-12-07 11:53:49.553","2026-12-07 11:53:50.892"
+"148","1","6285892494502","wamid.HBgNNjI4NTg5MjQ5NDUwMhUCABIYFDNBODhGNjYwMTNEQUM1ODY1OERCAA==","min teh pucuk x2 ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TEH PUCUK = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:54:12.396","2026-12-07 11:54:14.816"
+"149","2","6285332421569","wamid.HBgNNjI4NTMzMjQyMTU2ORUCABIYIENFM0IxOUZBRDVBRjdBQUE0RUZBMjdGNTdCRUJFRjE3AA==","mau pesan marsu 2 sama 1 susu, marsu esnya dipisah 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MARSU = Rp16.000
+- 1x SUSU = Rp5.000
+Total: Rp21.000
+Catatan: marsu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 11:57:18.225","2026-12-07 11:57:20.858"
+"150","1","6285340858488","wamid.HBgNNjI4NTM0MDg1ODQ4OBUCABIYFDNBREQyOTM5OThBMDA5OUE3N0I5AA==","makasih kak","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-07 11:59:58.549","2026-12-07 11:59:59.683"
+"151","1","6282278157591","wamid.HBgNNjI4MjI3ODE1NzU5MRUCABIYIERDODVGRTVBREVEM0Y0QTFDRDFEQUYyNDQyNjQ2NjkyAA==","tic tac x2 sama kentang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TICTAC = Rp4.000
+- 1x KENTANG = Rp12.000
+Total: Rp16.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 12:20:02.970","2026-12-07 12:20:05.889"
+"152","1","628134586110","wamid.HBgMNjI4MTM0NTg2MTEwFQIAEhggQ0RFRkIwMTgwOUJGRDVDMDA1NDNDMzI2OERCNjkyNTkA","MI KUAH DOUBLE X2
+AQUA 3
+1 COLA MAKASIH","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x MI KUAH DOUBLE = Rp28.000
+- 3x AQUA = Rp15.000
+- 1x COLA = Rp7.000
+Total: Rp50.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 12:38:49.849","2026-12-07 12:38:50.977"
+"153","1","628571905847","wamid.HBgMNjI4NTcxOTA1ODQ3FQIAEhgUM0E2REM4M0M5ODlGRjc2MEY2QkIA","3 MILO, 2 FANTA, CHIKI TWIST, MILO PEDAS","ORDER","OK","Pesanan kamu sudah kami catat:
+- 3x MILO = Rp21.000
+- 2x FANTA = Rp14.000
+- 1x TWIST = Rp3.000
+Total: Rp38.000
+Catatan: milo pedas
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 12:47:13.705","2026-12-07 12:47:15.958"
+"154","2","6285792832365","wamid.HBgNNjI4NTc5MjgzMjM2NRUCABIYIEExMTcyMDBGNTNFMDc0RTI1NEE0RDQyNjc0NEJGRjFCAA==","kak beng drink sama mi double sama 1 joshua","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x DRINK BENG BENG = Rp7.000
+- 1x MI DOUBLE = Rp14.000
+- 1x JOSHUA = Rp8.000
+Total: Rp29.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 13:03:53.820","2026-12-07 13:03:55.488"
+"155","2","6281373953571","wamid.HBgNNjI4MTM3Mzk1MzU3MRUCABIYIEMyN0RGQ0Q5RjYxQzc4QjQ2OTE3QzE4OEI3MDRDOTUxAA==","mi telor + tictic","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x MI TELOR = Rp11.000
+- 1x TICTIC = Rp3.000
+Total: Rp14.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 13:16:40.055","2026-12-07 13:16:42.515"
+"156","2","6281283672627","wamid.HBgNNjI4MTI4MzY3MjYyNxUCABIYFDNBRTEzRkVENjg4MkUwNzA5Nzc3AA==","ORDER ESBATU + 1 MI DOUBLE TELOR + 1 RICE BOWL, MI DOUBLE TELOR PEDAS 🙏","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x ES BATU = Rp3.000
+- 1x MI DOUBLE TELOR = Rp17.000
+- 1x RICE BOWL = Rp15.000
+Total: Rp35.000
+Catatan: mi double telor pedas
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 13:26:45.156","2026-12-07 13:26:47.699"
+"157","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYFDNBNjQ3N0Q0RjI3QjIyOUQ5QUFDAA==","PESAN 2 AQUA KAK","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x AQUA = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 13:36:00.388","2026-12-07 13:36:02.421"
+"158","2","6287839374062","wamid.HBgNNjI4NzgzOTM3NDA2MhUCABIYIDc0REMzMUQxNDBBNjRFMERDOTgyRURCRjExODZCN0RDAA==","cappuccino ada kak?","QUESTION","OK","Maaf kak, cappuccino belum ada di menu kami.",,,"2026-12-07 13:39:25.803","2026-12-07 13:39:27.435"
+"159","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYFDNBQjI3NDJCQzdDMkFBQkRGNEIwAA==","order telor x2 + teh hangat x2","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x TELOR = Rp6.000
+- 2x TEH HANGAT = Rp10.000
+Total: Rp16.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 13:42:23.390","2026-12-07 13:42:25.896"
+"160","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYFDNBRDNBRDMxQjE3Q0FFRjNBOTdBAA==","makasih kak","OTHER","OK","Sama-sama kak, pesanannya segera diproses kasir ya.",,,"2026-12-07 13:47:28.310","2026-12-07 13:47:30.235"
+"161","2","6285743417788","wamid.HBgNNjI4NTc0MzQxNzc4OBUCABIYIEM4REYzQkFFNDkxNzI0QTI4MzYzN0E2QTUxNjM4MjY2AA==","kak sprite x2, 1 pucuk","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x SPRITE = Rp14.000
+- 1x TEH PUCUK = Rp5.000
+Total: Rp19.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 14:21:47.669","2026-12-07 14:21:49.639"
+"162","2","6282256170410","wamid.HBgNNjI4MjI1NjE3MDQxMBUCABIYFDNBMjE3RTQ5Mjk1NTE2RDM3QzM1AA==","es batu 2 + telor 1 + 1 susu, es batu esnya dipisah ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x ES BATU = Rp6.000
+- 1x TELOR = Rp3.000
+- 1x SUSU = Rp5.000
+Total: Rp14.000
+Catatan: es batu esnya dipisah
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 14:43:50.102","2026-12-07 14:43:52.905"
+"163","1","628581543560","wamid.HBgMNjI4NTgxNTQzNTYwFQIAEhgUM0FFNEQzOEJGMDQ2Qjg0QUNGRTUA","kak tictic makasih","ORDER","OK","Pesanan kamu sudah kami catat:
+- 1x TICTIC = Rp3.000
+Total: Rp3.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 14:48:51.329","2026-12-07 14:48:54.328"
+"164","1","6285796931819","wamid.HBgNNjI4NTc5NjkzMTgxORUCABIYFDNBQUFERkNGMzY0NTk0N0ZCN0E3AA==","min floridina 2 ya bang","ORDER","OK","Pesanan kamu sudah kami catat:
+- 2x FLORIDINA = Rp10.000
+Total: Rp10.000
+Pesanan sedang menunggu konfirmasi kasir.",,,"2026-12-07 14:52:59.184","2026-12-07 14:53:00.725"
