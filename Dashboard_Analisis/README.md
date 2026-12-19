@@ -4,6 +4,8 @@ Dashboard analitik berbasis **Streamlit** untuk memantau performa bisnis F&B SW 
 
 Dashboard tidak menghitung apa pun langsung dari data mentah saat halaman dibuka. Data operasional dibaca oleh sebuah **pipeline** (pembersihan, validasi, analisis), hasilnya disimpan sebagai _snapshot_ di database analisis, lalu dashboard hanya menampilkan snapshot tersebut.
 
+Link: https://sw-game-business-analytics-dashboard.streamlit.app/
+
 ## Fitur
 
 - **9 halaman analisis** dengan filter cabang, periode, dan riwayat analisis.

@@ -2,6 +2,8 @@
 
 Repository ini berisi seluruh alur pengolahan data operasional **SW Game Bali** (cabang **Bedugul** dan **Nangka**): dari pembersihan catatan penjualan manual di Excel, pemuatan ke database PostgreSQL, analisis data, sampai dashboard untuk Owner dan tim operasional.
 
+Link Dashboard Aalisis: https://sw-game-business-analytics-dashboard.streamlit.app/
+
 ## Latar Belakang
 
 SW Game mencatat pesanan F&B dan stok bahan baku secara manual, tanpa pemotongan stok otomatis. Dampaknya:
