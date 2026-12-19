@@ -7,7 +7,7 @@ import streamlit as st
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
-load_dotenv(Path(__file__).resolve().parent / ".env")
+load_dotenv(Path(r"D:\ASSETS ADSI\Cleaning\Dashboard\.env"))
 
 CACHE_SECONDS = 300
 NUMERIC_COLUMNS = ["forecast_qty", "safety_stock", "current_stock", "buy_qty"]
