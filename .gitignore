@@ -1,20 +1,31 @@
-# ENVIRONMENT
+# ENVIRONMENT & RAHASIA
 **/.env
 **/.env.*
 !**/.env.example
+**/.streamlit/secrets.toml
+**/.streamlit/credentials.toml
 
-# ANALISIS DATA
+# PYTHON (Analisis_Data, Cleaning, Dashboard_Analisis)
 **/.venv/
 **/venv/
 **/__pycache__/
 **/*.py[cod]
+**/*.egg-info/
 **/.ipynb_checkpoints/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage
+**/htmlcov/
 
-# NODE.JS
+# NODE.JS (ETL)
 **/node_modules/
 **/dist/
 **/build/
 **/coverage/
+
+# HASIL PIPELINE (salinan JSON snapshot analisis, berisi data bisnis)
+**/snapshots/
 
 # LOGS
 **/*.log
@@ -22,12 +33,15 @@
 **/yarn-debug.log*
 **/pnpm-debug.log*
 
-# TEMPORARY & SYSTEM FILES
+# FILE SEMENTARA & SISTEM
 **/.DS_Store
 **/Thumbs.db
 **/*.tmp
 **/*.temp
 **/*.swp
 **/*.swo
+**/~$*
 
+# EDITOR
 **/.vscode/
+**/.idea/

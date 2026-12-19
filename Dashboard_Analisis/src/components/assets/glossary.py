@@ -1,0 +1,132 @@
+DEF = {
+    "revenue": "Jumlah nilai seluruh transaksi penjualan pada periode, tanpa menyaring status transaksi (termasuk BON_PEGAWAI). Angka ini bukan kas yang sudah diterima. Rincian per status ada di halaman Penjualan.",
+    "transaksi": "Jumlah transaksi penjualan pada cabang dan periode yang dipilih.",
+    "rata_harian": "Total nilai transaksi dibagi jumlah hari kalender pada periode, termasuk hari tanpa transaksi.",
+    "rata_transaksi": "Total nilai transaksi dibagi jumlah transaksi.",
+    "kontribusi": "Persentase bagian suatu cabang atau menu terhadap total yang dibandingkan.",
+    "porsi": "Jumlah porsi menu yang terjual, sesuai kuantitas pada item penjualan.",
+    "jam_ramai": "Jam (WITA) dengan persentase jumlah transaksi tertinggi. Penentuannya berdasarkan jumlah transaksi, bukan nilai rupiah.",
+    "hari_ramai": "Hari dalam seminggu dengan rata-rata transaksi tertinggi. Rata-rata dihitung per kemunculan hari pada periode, sehingga hari yang lebih sering muncul tidak tampak lebih ramai.",
+    "peta_panas": "Tabel berwarna dengan hari pada sumbu vertikal dan jam pada sumbu horizontal. Warna yang lebih pekat berarti rata-rata transaksi per hari lebih banyak.",
+    "pemakaian": "Perkiraan pemakaian bahan, yaitu porsi terjual dikalikan takaran resep (BOM). Angka ini bukan hasil pengukuran fisik.",
+    "hpp": "Harga pokok per satuan dasar bahan yang diambil dari riwayat stok masuk. Bahan tanpa riwayat stok masuk tidak memiliki HPP sehingga nilainya tidak ikut dihitung.",
+    "batas_bawah": "Total rupiah hanya mencakup bahan yang memiliki HPP, sehingga nilai sebenarnya bisa lebih besar.",
+    "kekurangan_7_hari": "Perkiraan nilai kekurangan stok untuk kebutuhan 7 hari ke depan, yaitu rata-rata pemakaian harian dikalikan 7 lalu dikurangi saldo stok. Saldo nol atau positif dipisahkan dari saldo negatif. Angka ini perkiraan dari data historis, bukan purchase order.",
+    "status_stok": "Status berjenjang: habis di sistem (saldo nol atau negatif), di bawah stok minimum, di bawah kebutuhan 7 hari, atau aman. Satu bahan hanya masuk ke satu status.",
+    "hari_cakupan": "Stok saat ini dibagi rata-rata pemakaian harian. Hasilnya perkiraan berapa hari stok masih cukup.",
+    "diff": "Stok fisik dikurangi stok sistem. Nilai negatif berarti stok kurang (fisik lebih sedikit), nilai positif berarti stok lebih (fisik lebih banyak).",
+    "item_selisih": "Persentase item opname yang selisihnya tidak nol dari seluruh item yang dihitung.",
+    "stok_sistem_nol": "Item opname yang stok sistemnya nol atau negatif. Selisih pada item ini lebih mencerminkan celah pencatatan daripada selisih fisik.",
+    "cakupan_bahan": "Persentase bahan milik cabang yang pernah masuk hitungan opname pada periode.",
+    "analisis": "Hasil satu kali proses pipeline yang disimpan sebagai satu baris pada tabel AnalysisRun, sehingga dapat dilihat kembali dan dibandingkan.",
+    "status_data": "LULUS berarti semua pemeriksaan bersih. PERINGATAN berarti ada pemeriksaan tidak wajib yang memiliki temuan, tetapi hasil tetap dapat dipakai. GAGAL berarti pipeline berhenti dan tidak menyimpan hasil.",
+}
+
+GLOSARIUM = [
+    ("Pendapatan (total nilai transaksi)", DEF["revenue"]),
+    ("Transaksi", DEF["transaksi"]),
+    ("Rata-rata per transaksi", DEF["rata_transaksi"]),
+    ("Rata-rata per hari", DEF["rata_harian"]),
+    ("Kontribusi", DEF["kontribusi"]),
+    ("Porsi", DEF["porsi"]),
+    ("Hari tersibuk dan tersepi", DEF["hari_ramai"]),
+    ("Jam puncak", DEF["jam_ramai"]),
+    ("Peta panas", DEF["peta_panas"]),
+    ("BOM", "Bill of Materials, yaitu daftar bahan beserta takaran yang dipakai untuk membuat satu menu."),
+    ("Pemakaian bahan", DEF["pemakaian"]),
+    ("HPP", DEF["hpp"]),
+    ("Batas bawah", DEF["batas_bawah"]),
+    ("Stok masuk", "Nilai bahan yang masuk ke stok pada periode, dihitung dengan HPP."),
+    ("Reject", "Bahan yang dibuang atau rusak sehingga tidak terpakai untuk penjualan. Nilainya dihitung dengan HPP."),
+    ("Stok minimum", "Batas jumlah stok yang ditetapkan untuk setiap bahan. Stok di bawah batas ini perlu segera dibeli."),
+    ("Kebutuhan 7 hari", DEF["kekurangan_7_hari"]),
+    ("Cakupan stok (hari)", DEF["hari_cakupan"]),
+    ("Status stok", DEF["status_stok"]),
+    ("Stock opname", "Pencocokan jumlah stok yang tercatat di sistem dengan jumlah fisik di tempat penyimpanan."),
+    ("Selisih (diff)", DEF["diff"]),
+    ("Item berselisih", DEF["item_selisih"]),
+    ("Stok sistem nol atau negatif", DEF["stok_sistem_nol"]),
+    ("Netto", "Selisih lebih dikurangi selisih kurang. Netto positif berarti nilai stok lebih lebih besar daripada nilai stok kurang."),
+    ("Cakupan bahan diopname", DEF["cakupan_bahan"]),
+    ("Median ketidaksesuaian", "Nilai tengah persentase ketidaksesuaian stok fisik terhadap stok sistem pada item yang stok sistemnya positif."),
+    ("Pipeline", "Program analisis yang membaca data sumber, membersihkan, memvalidasi, menghitung, lalu menyimpan hasilnya."),
+    ("Analisis dan ID analisis", DEF["analisis"]),
+    ("Versi data", "Kode ringkas isi data sumber saat dianalisis. Kode yang sama berarti data sumber tidak berubah."),
+    ("Versi pipeline", "Nomor versi program analisis yang menghasilkan analisis tersebut."),
+    ("Status validasi", DEF["status_data"]),
+    ("WITA", "Waktu Indonesia Tengah (UTC+08:00). Seluruh jam dan waktu pada dashboard memakai WITA."),
+]
+
+PANDUAN = [
+    (
+        "Mulai dari sini",
+        [
+            "Dashboard menampilkan hasil analisis yang sudah tersimpan. Angkanya baru berubah setelah analisis baru dijalankan lewat tombol **Perbarui data**.",
+            "Saat dibuka, dashboard memeriksa perubahan data sumber. Jika ada, Anda dapat memilih menjalankan analisis baru atau tetap memakai hasil sebelumnya.",
+            "Mulailah dari halaman **Ringkasan** untuk melihat empat angka utama, lalu buka halaman lain untuk rincian.",
+        ],
+    ),
+    (
+        "Membaca bagian atas halaman",
+        [
+            "Judul dan keterangan di bawahnya menjelaskan isi halaman.",
+            "Label di bawah keterangan menunjukkan status validasi data, tanggal transaksi terakhir, waktu analisis dibuat, serta cabang dan periode yang sedang ditampilkan.",
+            "**Data Lolos Validasi** berarti semua pemeriksaan data bersih. Jika label berubah menjadi peringatan atau gagal, buka halaman **Kualitas Data**.",
+        ],
+    ),
+    (
+        "Memakai filter",
+        [
+            "**Cabang**: pilih Semua, Bedugul, atau Nangka. Pilihan ini berlaku di seluruh halaman.",
+            "**Periode tampilan**: hanya memengaruhi halaman **Penjualan** dan **Pola Waktu**, karena kedua halaman itu dihitung ulang dari transaksi. Halaman lain selalu memakai seluruh periode analisis, dan label di bawah keterangan halaman menuliskannya sebagai Periode analisis.",
+            "**Riwayat analisis**: pilih analisis lama untuk melihat hasilnya di seluruh halaman.",
+            "**Reset**: mengembalikan cabang dan periode ke pengaturan awal.",
+        ],
+    ),
+    (
+        "Isi setiap halaman",
+        [
+            "**Ringkasan**: total pendapatan, jumlah transaksi, bahan yang perlu perhatian, dan item opname berselisih, disertai tren pendapatan, menu teratas, dan bahan prioritas.",
+            "**Penjualan**: pendapatan, jumlah transaksi, serta rata-rata per transaksi dan per hari. Ada perbandingan cabang, pendapatan per bulan, dan pendapatan per status transaksi.",
+            "**Performa Menu**: menu dengan pendapatan dan porsi tertinggi, menu dengan pendapatan terendah, lima menu teratas tiap cabang, dan menu aktif yang tidak memiliki transaksi.",
+            "**Pola Waktu**: hari tersibuk dan tersepi, jam puncak, serta kepadatan transaksi menurut hari dan jam.",
+            "**Bahan Baku**: nilai pemakaian, stok masuk, dan reject, beserta sepuluh bahan dengan pemakaian terbesar.",
+            "**Perencanaan Stok**: bahan yang habis, di bawah stok minimum, atau di bawah kebutuhan 7 hari, beserta perkiraan nilai kekurangannya.",
+            "**Selisih Opname**: perbandingan stok sistem dan stok fisik, nilai selisih, dan item dengan selisih terbesar.",
+            "**Kualitas Data**: daftar pemeriksaan validasi yang dijalankan pipeline.",
+            "**Riwayat Analisis**: daftar analisis yang tersimpan.",
+        ],
+    ),
+    (
+        "Membaca grafik dan tabel",
+        [
+            "Setiap grafik memiliki judul sumbu beserta satuannya, dan angka ditampilkan langsung pada batang.",
+            "Batang yang disandingkan memakai skala yang sama, sehingga panjangnya dapat dibandingkan langsung.",
+            "Grafik garis hanya memberi angka pada titik tertinggi, dan peta panas hanya memberi angka pada lima sel tertinggi. Arahkan kursor ke grafik untuk melihat nilai lainnya.",
+            "Warna cabang tetap di seluruh halaman: Bedugul biru dan Nangka oranye.",
+        ],
+    ),
+    (
+        "Memperbarui data",
+        [
+            "Klik **Perbarui data**, pilih periode (otomatis 3 bulan terakhir, satu bulan penuh, atau rentang tanggal), isi label bila perlu, lalu klik **Mulai analisis**.",
+            "Hasil lama tidak ditimpa. Semua analisis tetap tersimpan dan dapat dipilih kembali pada **Riwayat analisis**.",
+        ],
+    ),
+    (
+        "Hal yang perlu diperhatikan",
+        [
+            "Pendapatan adalah total nilai transaksi dan bukan kas yang sudah diterima.",
+            "Nilai yang dihitung dengan HPP merupakan batas bawah, karena bahan tanpa HPP tidak ikut dihitung.",
+            "Selisih opname bukan bukti penyebab dan tidak menunjuk pihak yang bertanggung jawab.",
+            "Perencanaan Stok adalah perkiraan dari data historis dan bukan purchase order.",
+        ],
+    ),
+]
+
+MICROCOPY = {
+    "belum_ada": "Belum ada hasil analisis. Gunakan Perbarui data untuk menjalankan analisis pertama.",
+    "berjalan": "Analisis sedang diperbarui. Anda tetap dapat melihat hasil terakhir yang berhasil.",
+    "peringatan": "Hasil tersedia, tetapi ada temuan pada pemeriksaan data. Buka Kualitas Data untuk melihat dampaknya.",
+    "tanpa_transaksi": "Tidak ada transaksi yang tercatat untuk filter dan periode ini. Hal ini tidak otomatis berarti cabang atau menu tidak beroperasi.",
+}
